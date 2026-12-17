@@ -37,7 +37,7 @@ button[aria-pressed=true]{background:var(--main);color:var(--bg);font-weight:700
 .fit .ln{display:inline-block}.fit.mid{display:block;text-align:center;margin:.4em 0}
 .katex-display{overflow-x:auto;overflow-y:hidden;margin:.4em 0;padding:2px 0}
 svg[role=img]{display:block;width:100%;max-width:360px;margin:6px auto;fill:var(--ink);font-size:13px}
-.gw{position:relative;max-width:360px;margin:6px auto}.gw svg{margin:0}.ax{position:absolute;white-space:nowrap;font-size:13px;line-height:1.2;transform:translate(-50%,-50%)}.gw text{font-family:KaTeX_Main,serif;font-size:15px}.lb{position:absolute;white-space:nowrap;font-size:12px;line-height:1.2;background:var(--card);border-radius:4px;padding:0 2px}.lb .katex-display{margin:0}
+.gw{position:relative;max-width:360px;margin:6px auto}.gw svg{margin:0}.ax{position:absolute;white-space:nowrap;font-size:13px;line-height:1.2;transform:translate(-50%,-50%)}.gw text{font-family:KaTeX_Main,serif;font-size:15px}.gw.sg text{font-family:inherit;font-size:inherit}.lb{position:absolute;white-space:nowrap;font-size:12px;line-height:1.2;background:var(--card);border-radius:4px;padding:0 2px}.lb .katex-display{margin:0}
 .em{color:#d0342c;font-weight:700;text-decoration:underline;text-underline-offset:3px}
 #full{width:100%;margin-bottom:10px}
 @font-face{font-family:Nalgae;src:url(nalgae.ttf)}
@@ -128,6 +128,17 @@ const hx=-m*(1-3*m)/(1+m*m),hy=f(hx);
 const x0=Math.abs(m)>1e-9?Math.max(-2.4,Math.min(3-3/m,3+2.2/m)):-2.4,x1=Math.abs(m)>1e-9?Math.min(4.6,Math.max(3-3/m,3+2.2/m)):4.6;
 const s=P.axes+'<path d="M'+P.X(x0)+' '+P.Y(f(x0))+'L'+P.X(x1)+' '+P.Y(f(x1))+'" stroke="'+(ok?"#d0342c":"var(--main)")+'" stroke-width="3"/><path d="M'+P.X(0)+' '+P.Y(0)+'L'+P.X(hx)+' '+P.Y(hy)+'" stroke="#d0342c" stroke-width="2.5"/>'+P.dot(hx,hy,"var(--main)")+P.dot(3,1,"#2747c9")+P.tx(3,1,"(3, 1)",4,-10);
 const t="기울기 m = "+frac(m)+"<br>"+(ok?RED("거리 = 1 !"):"<b>거리 ≒ "+d.toFixed(2)+"</b>");return{svg:s,text:t}}};
+/* 정지 그림도 슬라이더와 같은 모양: 슬라이더 그림(draw)에 설명만 덧붙임 */
+function still(o,v,add,names){let s=o.draw(v).svg;for(const [a,b] of names||[])s=s.replace(">"+a+"<",">"+b+"<");return '<div class="gw sg"><svg viewBox="0 0 360 '+o.H+'" role="img" aria-label="그림">'+s+(add||"")+'</svg></div>'}
+const line2=(P,a,b,c,w,x)=>'<path d="M'+P.X(a[0])+' '+P.Y(a[1])+'L'+P.X(b[0])+' '+P.Y(b[1])+'" stroke="'+c+'" stroke-width="'+(w||3)+'" fill="none" '+(x||"")+'/>';
+const word=(P,p,t,c,dx,dy)=>'<text x="'+(P.X(p[0])+(dx||0))+'" y="'+(P.Y(p[1])+(dy||0))+'" text-anchor="middle" style="fill:'+c+'">'+t+'</text>';
+const sq=(P,V,A,B)=>{const u=p=>{const x=P.X(p[0])-P.X(V[0]),y=P.Y(p[1])-P.Y(V[1]),d=Math.hypot(x,y);return[x/d*10,y/d*10]},a=u(A),b=u(B);return '<path d="M'+(P.X(V[0])+a[0])+' '+(P.Y(V[1])+a[1])+'l'+b+'l'+[-a[0],-a[1]]+'" fill="none" stroke="#d0342c" stroke-width="1.5"/>'};
+const G8={get svg(){const P=plane(-4,6,-1.4,7.6,316),mark=(a,b)=>{const x=(P.X(a[0])+P.X(b[0]))/2,y=(P.Y(a[1])+P.Y(b[1]))/2,dx=P.X(b[0])-P.X(a[0]),dy=P.Y(b[1])-P.Y(a[1]),d=Math.hypot(dx,dy),u=dx/d,w=dy/d;return [-2.5,2.5].map(k=>'<path d="M'+(x+u*k-w*6)+' '+(y+w*k+u*6)+'L'+(x+u*k+w*6)+' '+(y+w*k-u*6)+'" stroke="#d0342c" stroke-width="1.5"/>').join("")};
+return still(M8,5,mark([0,5],[-2,1])+mark([0,5],[4,3])+word(P,[-2,1],"A(-2, 1)","var(--ink)",0,22)+word(P,[4,3],"B(4, 3)","var(--ink)",0,-11)+word(P,[0,5],"P(0, 5)","var(--ink)",30,-8),[["A",""],["B",""],["P",""]])}};
+const G80={get svg(){const P=plane(-5,5,-1.5,7.5,M80.H);return still(M80,-4/3,word(P,[.5,2],"5","#d0342c",12,0))}};
+const G90={get svg(){const P=plane(-2,5,-3.2,2.4,292);return still(M90,-.5,sq(P,[2,0],[1,-2],[0,1])+word(P,[1.5,-1],"√5","#d0342c",16,6))}};
+const G95={get svg(){const P=plane(-5,4,-3,4,M95.H);return still(M95,-.5,line2(P,[-1,0],[0,2],"#d0342c")+sq(P,[-1,0],[0,2],[1,-1])+P.dot(-1,0,"#d0342c")+P.dot(0,2,"#2747c9")+word(P,[3,-2],"l","var(--main)",4,-8))}};
+const G96={get svg(){const P=plane(-2.4,4.6,-2,3.2,272),O=[0,0],d='stroke-dasharray="4 3"';return still(M96,0,line2(P,[-.9,-1.925],[4.2,1.9],"#2f6fd6")+line2(P,O,[0,1],"#d0342c",2,d)+line2(P,O,[.6,-.8],"#d0342c",2,d)+P.dot(0,1,"var(--main)")+P.dot(.6,-.8,"#2f6fd6")+P.dot(3,1,"#d0342c")+word(P,[0,.5],"1","#d0342c",-9,4)+word(P,[.3,-.4],"1","#d0342c",10,0))}};
 function move(card,o){mover(card,o);card.querySelector(".sl b").textContent=o.v+"의 값을 움직여 보세요"}
 
 /* 좌표 그림 도우미: 점·선분·직선을 주면 범위를 잡아 그려요 */
@@ -311,7 +322,7 @@ $x=2,~~y=0$
 직선이 두 점 $(1,-2),\ (2,0)$ 을 잇는 선분과
 **수직**일 때 최대
 $$(\text{최댓값})=\sqrt{(2-1)^2+(0+2)^2}=\sqrt5$$`,
-g:F90,sl:c=>move(c,M90),k:r`정점을 지나는 직선과의 거리의 최댓값
+g:G90,sl:c=>move(c,M90),k:r`정점을 지나는 직선과의 거리의 최댓값
 = **점과 정점 사이의 거리**`,a:r`$\sqrt5$`},
 96:{h:r`기울기를 $m$ 으로 놓고, 원점과의 거리를 식으로 쓰면?`,
 p:r`점 $(3,1)$ 을 지나는 직선
@@ -331,7 +342,7 @@ $m=0$ 또는 $m=\dfrac34$
 @G
 거리가 $1$ 인 직선은 **2개**예요.
 $$\therefore\ 0+\dfrac34=\dfrac34$$`,
-g:F96,sl:c=>move(c,M96),c:r`세로선 $x=3$ 은 원점과의 거리가 $3$ 이라
+g:G96,sl:c=>move(c,M96),c:r`세로선 $x=3$ 은 원점과의 거리가 $3$ 이라
 해당되지 않아요.`,k:r`직선은 $ax+by+c=0$ 꼴로 바꾼 뒤 거리 공식`,a:r`③ $\dfrac34$`},
 105:{h:r`각의 이등분선 위의 점의 특징은?`,
 p:r`두 직선 $x+2y-3=0,\ 2x+y-3=0$
@@ -459,7 +470,7 @@ $$-2b+5=-6b+25$$
 $$4b=20$$
 $$\therefore\ b=5$$
 @G`,
-g:fg({pts:{A:[-2,1,"A(-2, 1)"],B:[4,3,"B(4, 3)"],P:[0,5,"P(0, 5)"]},hot:["P"],seg:[["P","A"],["P","B"]],eq:[["P","A"],["P","B"]]}),
+g:G8,
 sl:c=>move(c,M8),k:r`같은 거리 → $\overline{AP}^2=\overline{BP}^2$
 이차항이 지워져 일차방정식!`,a:r`⑤ $5$`},
 9:{h:r`$A$ 를 원점에 두면 세 지점의 좌표는?`,
@@ -1421,7 +1432,7 @@ $x=-1,~~y=4$
 $$P(-1,4)$$
 @G
 $$\therefore\ \overline{PQ}=\sqrt{3^2+4^2}=5$$`,
-g:fg({pts:{P:[-1,4,"P(-1, 4)"],R:[2,0,"Q(2, 0)"]},seg:[["P","R"]],len:[["P","R","5",10]]}),
+g:G80,
 sl:c=>move(c,M80),k:r`정점 = $m$ 을 0으로 만드는 점`,a:r`⑤ $5$`},
 });
 const M95=RL({pt:[-1,0],view:[-5,4,-3,4],min:-2,max:1,step:.25,start:-2,stops:[-.5],pts:[[-1,0,"(-1, 0)",-30,-6],[0,2,"(0, 2)",24,-4]],info:m=>{const d=Math.abs(m-2)/Math.hypot(m,1),ok=Math.abs(m+.5)<1e-9;return[ok?"거리 = √5 !":"거리 ≒ "+d.toFixed(2),ok]}});
@@ -1617,7 +1628,7 @@ $$(2m+1)^2=0$$
 $$\therefore\ m=-\dfrac12$$
 @G
 두 점 사이의 거리가 $\sqrt5$ 라서, 두 점을 이은 선분과 **수직**일 때예요.`,
-g:fg({pts:{P:[-1,0,"(-1, 0)"],R:[0,2,"(0, 2)"]},red:[["P","R"]],lines:[[1,2,1,null,"l"]],right:[["R","P",[1,-1]]],view:[[-3,-2],[3,3]]}),
+g:G95,
 sl:c=>move(c,M95),k:r`거리가 두 점 사이의 거리와 같으면 **수직**`,a:r`① $-\dfrac12$`},
 97:{h:r`원점이 꼭짓점일 때 쓰는 넓이 공식은?`,
 p:r`$O(0,0),\ A(4,2),\ B(1,3)$
