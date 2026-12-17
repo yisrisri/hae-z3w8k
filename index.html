@@ -1,0 +1,1939 @@
+<!DOCTYPE html><html lang="ko"><head><meta charset="utf-8"><title>이슬샘 풀이집 (A반 공수2)</title>
+<meta name="claude:search" content="공통수학2 평면좌표와 직선의 방정식 1~108번 해설 페이지. 힌트, 풀이 순서, 전체 해설과 그림이 있다.">
+<meta property="og:type" content="website"><meta property="og:title" content="이슬샘 풀이집 (A반 공수2)"><meta property="og:image" content="https://yisrisri.github.io/hae-z3w8k/og-A2.png"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="600"><meta property="og:description" content="공수2 평면좌표·직선의 방정식, 이슬샘 수업을 복습할 수 있는 해설 페이지예요."><meta property="og:url" content="https://yisrisri.github.io/hae-z3w8k/">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/KaTeX/0.16.9/katex.min.css">
+<style>
+:root{--bg:#f4f7f6;--card:#fff;--ink:#17211f;--sub:#5b6b68;--main:#0f6e64;--line:#cfdedb}
+@media (prefers-color-scheme:dark){:root{--bg:#101716;--card:#19221f;--ink:#e8f0ee;--sub:#a3b5b1;--main:#3fb5a6;--line:#2e3f3b}}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.8 system-ui,sans-serif;word-break:keep-all}
+main{max-width:640px;margin:0 auto;padding:14px}
+header{position:relative;overflow:hidden;background:linear-gradient(135deg,#0b5a52,#1a9b8c);color:#fff;border-radius:18px;padding:18px 108px 16px 18px;min-height:128px;margin:2px 0 10px;box-shadow:0 4px 14px rgba(15,110,100,.25)}
+header::after{content:"ax + by + c = 0";position:absolute;left:14px;bottom:-4px;font:italic 700 26px/1 KaTeX_Main,serif;color:#fff;opacity:.13;white-space:nowrap;pointer-events:none}
+.tag{display:inline-block;font-size:12px;background:rgba(255,255,255,.2);border-radius:20px;padding:0 10px;line-height:1.7}
+.ch{position:absolute;right:8px;bottom:0;height:116px;width:auto;filter:drop-shadow(0 2px 4px rgba(0,0,0,.25))}
+h1{font:400 28px/1.25 Nalgae,system-ui,sans-serif;margin:6px 0 0;letter-spacing:-.5px}
+header .sub{font-size:15px;opacity:.9}
+.chip{display:inline-block;margin-top:10px;font-size:13px;font-weight:700;background:#fff;color:#0b5a52;border-radius:8px;padding:0 10px;line-height:1.8}
+.guide{margin:0 0 4px;font-size:14px;color:var(--sub);line-height:1.6}.guide b{color:var(--main)}.intro{margin:0 0 10px;padding:12px 14px;background:#fff8e6;border:1px solid #f0dca0;border-radius:12px;font-size:14px;line-height:1.7;color:#5a4a1a}.intro b{color:#b8741a}
+footer{text-align:center;color:var(--sub);font-size:13px;margin:18px 0 6px}
+#gate{background:var(--card);border:1.5px solid var(--line);border-radius:16px;padding:16px;margin:0 0 10px}
+#gate h2{margin:0 0 4px;font:400 24px Nalgae,system-ui,sans-serif}
+#gate p{margin:4px 0 10px;color:var(--sub);font-size:14px;line-height:1.6}
+#gate .row,#gate .names{display:grid;grid-template-columns:repeat(3,1fr);gap:6px;margin:8px 0}
+#gate input{width:100%;box-sizing:border-box;font:inherit;font-size:18px;letter-spacing:4px;text-align:center;padding:10px;border:1.5px solid var(--line);border-radius:10px;background:var(--bg);color:var(--ink);margin-top:6px}
+#go{width:100%;margin-top:10px;padding:12px;background:var(--main);color:var(--bg);font-weight:700;border:0}
+#go:disabled{opacity:.4}
+#who{font-size:13px;color:var(--sub);margin:0 0 6px}#who a{color:var(--main);cursor:pointer;text-decoration:underline}
+.fb{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin:6px 0}
+#nav button.v{position:relative}#nav button.v::before{content:"★";position:absolute;top:1px;left:5px;font-size:10px;line-height:1;color:#e0a100}#nav button.v[aria-pressed=true]::before{color:var(--bg)}
+.vd iframe{display:block;width:100%;aspect-ratio:16/9;border:0;border-radius:8px;margin:6px 0 2px}.vd button{width:100%;margin:6px 0 2px}.vd a{font-size:13px;color:var(--main)}.cvd summary{cursor:pointer;padding:10px 0;font-weight:700;color:var(--main)}.cvh{margin:14px 0 4px;font-weight:700}
+#nav{display:grid;grid-template-columns:repeat(5,1fr);gap:6px;margin:12px 0}#out{grid-column:1/-1;min-width:0}
+button{font:inherit;padding:8px 0;border:1px solid var(--line);border-radius:10px;background:var(--card);color:var(--ink)}
+button[aria-pressed=true]{background:var(--main);color:var(--bg);font-weight:700}
+.s{background:var(--card);border:1.5px solid var(--k);border-radius:12px;padding:8px 10px;margin:0 0 10px}
+.s>b{display:inline-block;background:color-mix(in srgb,var(--k) 18%,transparent);border-radius:6px;padding:0 8px}
+.katex-html{white-space:nowrap}
+.fit .ln{display:inline-block}.fit.mid{display:block;text-align:center;margin:.4em 0}
+.katex-display{overflow-x:auto;overflow-y:hidden;margin:.4em 0;padding:2px 0}
+svg[role=img]{display:block;width:100%;max-width:360px;margin:6px auto;fill:var(--ink);font-size:13px}
+.gw{position:relative;max-width:360px;margin:6px auto}.gw svg{margin:0}.ax{position:absolute;white-space:nowrap;font-size:13px;line-height:1.2;transform:translate(-50%,-50%)}.gw text{font-family:KaTeX_Main,serif;font-size:15px}.lb{position:absolute;white-space:nowrap;font-size:12px;line-height:1.2;background:var(--card);border-radius:4px;padding:0 2px}.lb .katex-display{margin:0}
+.em{color:#d0342c;font-weight:700;text-decoration:underline;text-underline-offset:3px}
+#full{width:100%;margin-bottom:10px}
+@font-face{font-family:Nalgae;src:url(nalgae.ttf)}
+.hw .s{font-family:Nalgae,system-ui,sans-serif;font-size:19px;line-height:2}
+.hw .s .katex-html>.base{padding:4px 0}.hw .lb .katex-html>.base,.hw .ax .katex-html>.base{padding:0}
+.hw .katex .hangul_fallback{font-family:Nalgae}
+.hw .s .katex{color:#2747c9}.hw .lb .katex,.hw .ax .katex{color:inherit}
+@media (prefers-color-scheme:dark){.hw .s .katex{color:#9db2ff}.hw .lb .katex,.hw .ax .katex{color:inherit}}
+.hw .s>b{margin-bottom:6px}
+.cvd .vd{font-family:Nalgae,system-ui,sans-serif;font-size:19px;line-height:2}.cvd .vd>b{margin-bottom:6px}
+.hw .pt{font-family:Nalgae,system-ui,sans-serif}
+.hw .s .katex{font-size:1em}
+.hw .katex-display>.katex{font-size:1em}
+.hw .lb .katex,.hw .ax .katex{font-size:1.21em}
+.vd{display:flow-root}.vd button.fold{float:right;width:auto;min-height:0;margin:0;padding:3px 10px;font-size:12px}
+.sl{max-width:360px;margin:12px auto;text-align:center;border-top:1px dashed var(--line);padding-top:8px}.sl .st{height:128px;line-height:64px;white-space:nowrap;overflow:hidden}.sl .st .katex{line-height:1.2}.sl .ends{display:flex;justify-content:space-between;font-size:12px;color:var(--sub);line-height:1.4}.sl input{width:100%;height:36px;accent-color:#d0342c}.sl button{width:100%;font-size:16px}
+#nav button.an{position:relative}#nav button.an::after{content:"★";position:absolute;top:1px;left:5px;font-size:10px;line-height:1;color:#8b3fd9}#nav button.v.an::after{left:16px}#nav button.an[aria-pressed=true]::after{color:#e9d2ff}
+</style></head><body><main>
+<header><img class="ch" src="iseul-character.png" alt="이슬샘"><span class="tag">학림수학</span><h1>수학은 이슬샘~!</h1><div class="sub">이슬샘 문제 해설집<br>(A반 공수2 정규수업)</div><span class="chip">공수2 문제풀이</span></header>
+<section id="gate" hidden></section><div id="app" hidden><div id="who"></div><nav id="unit"></nav><script src="/hae-z3w8k/units.js"></script><p class="intro">이 페이지는 이슬샘 수업을 듣는 친구들을 위해 만들었어요.<br><b>해설부터 보면 내 실력이 안 늘어요!</b><br>끝까지 고민해 보고, 꼭 막힐 때만<br><b>힌트 → 이렇게 풀자 → 전체 해설</b> 순서로 열어 보세요.😊<br><b>🔒 외부 공유 금지!</b> 우리 반 친구들만 봐요.</p><p class="guide"><b>①</b> 문제 번호 선택 → <b>②</b> 힌트 보기 → <b>③</b> 이렇게 풀자 →<br><b>④</b> 스스로 풀고 전체 해설로 확인</p>
+<p class="guide"><span style="color:#8b3fd9">★</span> 표시 문제는 <b>움직이는 그림</b>이 있어요.</p>
+<div id="cv" style="margin-top:10px"></div>
+<div id="nav"><div id="out"></div></div>
+<footer>학림수학 김이슬T · 010-3399-3825</footer></div><iframe name="hf" hidden></iframe>
+</main>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/KaTeX/0.16.9/katex.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/KaTeX/0.16.9/contrib/auto-render.min.js"></script>
+<script>
+const r=String.raw;
+// h:힌트 p:문제읽기 d:설계 s:풀이 g:그래프 c:검산 k:POINT a:답
+/* 도형 그림: 가로·세로 같은 비율 */
+function geo(x0,x1,y0,y1,axes,fn,label){const H=Math.round(340/(x1-x0)*(y1-y0))+20,P=plane(x0,x1,y0,y1,H),X=P.X,Y=P.Y;
+const S=(a,b,c,w,ex)=>'<path d="M'+X(a[0])+' '+Y(a[1])+'L'+X(b[0])+' '+Y(b[1])+'" stroke="'+(c||"var(--ink)")+'" stroke-width="'+(w||1.8)+'" fill="none" '+(ex||"")+'/>';
+const g={X,Y,seg:S,
+dash:(a,b,c)=>S(a,b,c||"var(--sub)",1.2,'stroke-dasharray="4 3"'),
+poly:(ps,f,o)=>'<polygon points="'+ps.map(p=>X(p[0])+","+Y(p[1])).join(" ")+'" fill="'+f+'" opacity="'+o+'"/>',
+dot:(p,c)=>'<circle cx="'+X(p[0])+'" cy="'+Y(p[1])+'" r="4" fill="'+(c||"var(--ink)")+'"/>',
+text:(p,t,dx,dy,c)=>'<text x="'+(X(p[0])+(dx||0))+'" y="'+(Y(p[1])+(dy||0))+'" text-anchor="middle"'+(c?' style="fill:'+c+'"':"")+'>'+t+'</text>',
+/* 같은 길이 표시(빨간 빗금 n개) */
+eq:(a,b,n)=>{const A=[X(a[0]),Y(a[1])],B=[X(b[0]),Y(b[1])],d=Math.hypot(B[0]-A[0],B[1]-A[1]),u=[(B[0]-A[0])/d,(B[1]-A[1])/d],m=[(A[0]+B[0])/2,(A[1]+B[1])/2];let s="";for(let i=0;i<n;i++){const k=(i-(n-1)/2)*5;s+='<path d="M'+(m[0]+u[0]*k-u[1]*6)+' '+(m[1]+u[1]*k+u[0]*6)+'L'+(m[0]+u[0]*k+u[1]*6)+' '+(m[1]+u[1]*k-u[0]*6)+'" stroke="#d0342c" stroke-width="2"/>'}return s},
+/* 직각 표시: 꼭짓점 v, 양쪽 점 a,b */
+right:(a,v,b)=>{const V=[X(v[0]),Y(v[1])],un=p=>{const q=[X(p[0])-V[0],Y(p[1])-V[1]],d=Math.hypot(q[0],q[1]);return[q[0]/d*10,q[1]/d*10]},p=un(a),q=un(b);return '<path d="M'+(V[0]+p[0])+' '+(V[1]+p[1])+'l'+q[0]+' '+q[1]+'l'+(-p[0])+' '+(-p[1])+'" stroke="#d0342c" stroke-width="1.6" fill="none"/>'}};
+return {svg:'<svg viewBox="0 0 360 '+H+'" role="img" aria-label="'+(label||"그림")+'">'+(axes?P.axes:"")+fn(g)+'</svg>'}}
+const C1="var(--main)",C2="#2f6fd6",RD="#d0342c",OR="#d9772b";
+
+const F12=geo(-4.6,4.6,-3.9,4.4,true,g=>{const A=[2,1],B=[-2,3],C=[0,-3],P=[-1,0];
+const r=Math.sqrt(10)*(g.X(1)-g.X(0));
+return '<circle cx="'+g.X(-1)+'" cy="'+g.Y(0)+'" r="'+r+'" fill="none" stroke="var(--sub)" stroke-dasharray="3 4"/>'+g.poly([A,B,C],C1,.12)+g.seg(A,B)+g.seg(A,C)+g.seg(B,C,C1,2.5)+g.right(B,A,C)+g.eq(A,B,2)+g.eq(A,C,2)+g.seg(P,A,RD,2)+[A,B,C].map(p=>g.dot(p)).join("")+g.dot(P,RD)+g.text(A,"A(2, 1)",28,-4)+g.text(B,"B(-2, 3)",-12,-10)+g.text(C,"C(0, -3)",34,12)+g.text(P,"P(-1, 0)",-32,18,RD)},"직각이등변삼각형과 외접원");
+
+const F19=geo(-1,11,-1.4,6.8,false,g=>{const A=[1.8,5.724],B=[0,0],C=[10,0],M=[5,0];
+return g.seg(A,B)+g.seg(B,C)+g.seg(C,A)+g.seg(A,M,RD,2.5)+g.eq(B,M,2)+g.eq(M,C,2)+[A,B,C,M].map(p=>g.dot(p)).join("")+g.text(A,"A",0,-9)+g.text(B,"B",-10,14)+g.text(C,"C",10,14)+g.text(M,"M",0,20)+g.text([.9,2.86],"6",-12,0)+g.text([5.9,2.86],"10",12,-4)+g.text([2.5,0],"5",0,20)+g.text([7.5,0],"5",0,20)},"삼각형 ABC와 중선 AM");
+
+const F30=geo(-3.6,10,-1.6,7.6,true,g=>{const A=[-2,1],B=[8,6],P=[4,4];let s=g.seg(A,B,C1,2.5);
+for(let i=0;i<5;i++){const a=[-2+2*i,1+i],b=[2*i,2+i],col=i<3?RD:C2,x0=g.X(a[0]),y0=g.Y(a[1]),x1=g.X(b[0]),y1=g.Y(b[1]);s+='<path d="M'+x0+' '+y0+'Q'+((x0+x1)/2-9)+' '+((y0+y1)/2-19)+' '+x1+' '+y1+'" stroke="'+col+'" stroke-width="1.6" fill="none"/>'+(i?g.dot(a,"var(--sub)"):"")}
+return s+[A,B].map(p=>g.dot(p)).join("")+g.dot(P,RD)+g.text(A,"A(-2, 1)",0,20)+g.text(B,"B(8, 6)",0,20)+g.text(P,"P",4,19,RD)+g.text([1,2.5],"③",-12,-20,RD)+g.text([6,5],"②",-12,-20,C2)},"선분 AB를 5등분한 그림");
+
+const F48=geo(-2.6,8.8,-1.4,13.4,false,g=>{const A=[0,12],B=[0,0],C=[6,0],D=[6,12],M=[3,6],G=[2,4],H=[5,6];
+return g.poly([A,B,C],C1,.14)+g.poly([C,D,M],OR,.18)+g.seg(A,B)+g.seg(B,C)+g.seg(C,D)+g.seg(D,A)+g.seg(A,C)+g.seg(B,D)+g.seg(G,H,RD,2.5)+[A,B,C,D,M].map(p=>g.dot(p)).join("")+g.dot(G,RD)+g.dot(H,RD)+g.text(A,"A(0, 12)",-4,-8)+g.text(B,"B(0, 0)",-6,18)+g.text(C,"C(6, 0)",6,18)+g.text(D,"D(6, 12)",6,-8)+g.text(M,"M",-14,4)+g.text(G,"G",-12,4,RD)+g.text(H,"G′",12,4,RD)},"직사각형과 두 무게중심");
+
+const F63=geo(-7.4,5,-4.4,6.2,true,g=>{const R=(a,b,c,d)=>[[a,c],[b,c],[b,d],[a,d]],r1=R(1,3,1,5),r2=R(-6,-2,-3,-1);
+let s="";for(const r of [r1,r2])s+=g.poly(r,OR,.22)+r.map((p,i)=>g.seg(p,r[(i+1)%4])).join("")+g.dash(r[0],r[2])+g.dash(r[1],r[3]);
+return s+g.seg([-6.8,-13/3],[4.2,29/6],C1,2.5)+g.dot([2,3],RD)+g.dot([-4,-2],RD)+g.text([2,3],"(2, 3)",-28,-2,RD)+g.text([-4,-2],"(-4, -2)",2,-26,RD)+g.text([1,0],"1",0,15)+g.text([3,0],"3",0,15)+g.text([-6,0],"-6",0,-6)+g.text([-2,0],"-2",0,-6)+g.text([0,5],"5",-10,5)+g.text([0,1],"1",-10,5)+g.text([0,-1],"-1",12,5)+g.text([0,-3],"-3",12,5)},"두 직사각형의 중심을 지나는 직선");
+
+const F65=geo(-5.4,7,-5.4,4.4,true,g=>{const A=[1,3],B=[-4,-1],C=[5,-4],D=[2,-3];
+return g.poly([A,B,D],C1,.18)+g.poly([A,D,C],OR,.22)+g.seg(A,B)+g.seg(B,C)+g.seg(C,A)+g.seg(A,D,RD,2.5)+[A,B,C].map(p=>g.dot(p)).join("")+g.dot(D,RD)+g.text(A,"A(1, 3)",30,-2)+g.text(B,"B(-4, -1)",0,20)+g.text(C,"C(5, -4)",12,18)+g.text(D,"D",-2,19,RD)+g.text([-1,-2],"②",0,20,C1)+g.text([3.5,-3.5],"①",0,20,OR)},"삼각형 ABC를 2대 1로 나누는 직선 AD");
+
+const F76=geo(-1,9,-1.2,7,true,g=>{const A=[1,5],C=[7,1],M=[4,3],D=[5,4.5],B=[3,1.5];
+return g.seg(A,B)+g.seg(B,C)+g.seg(C,D)+g.seg(D,A)+g.dash(A,C,"var(--ink)")+g.seg([1.6,-.6],[6.4,6.6],C1,2.5)+g.eq(A,M,2)+g.eq(M,C,2)+g.right(A,M,D)+[A,B,C,D].map(p=>g.dot(p)).join("")+g.dot(M,RD)+g.text(A,"A(1, 5)",0,-9)+g.text(C,"C(7, 1)",4,19)+g.text(B,"B",-12,4)+g.text(D,"D",-10,-6)+g.text(M,"M(4, 3)",32,6,RD)+g.text([6.4,6.6],"l",10,8,C1)},"마름모의 두 대각선");
+
+const F90=geo(-2,5,-3.2,2.4,true,g=>{const Q=[2,0],A=[1,-2];
+return g.seg([-1.6,1.8],[4.6,-1.3],C1,2.5)+g.seg(Q,A,RD,2.5)+g.right(A,Q,[0,1])+g.dot(Q)+g.dot(A,RD)+g.text(Q,"(2, 0)",12,-9)+g.text(A,"(1, -2)",0,20,RD)+g.text([1.5,-1],"√5",16,6,RD)},"거리가 최대인 직선");
+
+const F96=geo(-2.4,4.6,-2,3.2,true,g=>{const O=[0,0];
+return g.seg([-2,1],[4.4,1],C1,2.5)+g.seg([-.9,-1.925],[4.2,1.9],C2,2.5)+g.dash(O,[0,1],RD)+g.dash(O,[.6,-.8],RD)+g.dot([0,1],C1)+g.dot([.6,-.8],C2)+g.dot([3,1],RD)+g.text([3,1],"(3, 1)",-6,-12,RD)+g.text([0,.5],"1",-9,4,RD)+g.text([.3,-.4],"1",10,0,RD)},"원점에서 거리가 1인 두 직선");
+
+const F105=geo(-1.2,4.2,-1,3.8,true,g=>{const O=[0,0];
+return g.poly([O,[2,0],[0,2]],OR,.25)+g.seg([-.6,1.8],[3.6,-.3],"var(--sub)",1.6)+g.seg([-.2,3.4],[1.9,-.8],"var(--sub)",1.6)+g.seg([-.8,-.8],[2.9,2.9],C2,2.2)+g.seg([-.8,2.8],[2.8,-.8],C1,2.6)+g.dot([1,1],RD)+g.text([1,1],"(1, 1)",28,4,RD)+g.text([2,0],"2",5,16)+g.text([0,2],"2",10,-4)+g.text([2.9,2.9],"y = x",-24,0,C2)+g.text([2.6,-.6],"x + y = 2",18,8,C1)},"각의 이등분선 두 개");
+
+/* 움직이는 그림 */
+const M90={v:"m",H:292,min:-3,max:2,step:.125,start:-2,stops:[-.5],draw(m){const P=plane(-2,5,-3.2,2.4,292),d=Math.abs(-m+2)/Math.hypot(m,1),ok=Math.abs(m+.5)<1e-9;
+/* 직선 y=m(x-2), 점 (1,-2), 수선의 발 H */
+const hx=2+(-1-2*m)/(1+m*m),hy=m*(hx-2);
+const x0=Math.abs(m)>1e-9?Math.max(-2,Math.min(2-3.2/m,2+2.4/m)):-2,x1=Math.abs(m)>1e-9?Math.min(5,Math.max(2-3.2/m,2+2.4/m)):5;
+const s=P.axes+'<path d="M'+P.X(1)+' '+P.Y(-2)+'L'+P.X(2)+' '+P.Y(0)+'" stroke="var(--sub)" stroke-dasharray="4 3"/>'+'<path d="M'+P.X(x0)+' '+P.Y(m*(x0-2))+'L'+P.X(x1)+' '+P.Y(m*(x1-2))+'" stroke="var(--main)" stroke-width="3"/><path d="M'+P.X(1)+' '+P.Y(-2)+'L'+P.X(hx)+' '+P.Y(hy)+'" stroke="#d0342c" stroke-width="3"/>'+P.dot(2,0,"#2747c9")+P.dot(1,-2,"#d0342c")+P.dot(hx,hy,"var(--main)")+P.tx(2,0,"(2, 0)",8,-10)+P.tx(1,-2,"(1, -2)",0,20);
+const t="기울기 m = "+frac(m)+"<br>"+(ok?RED("거리 = √5 ≒ 2.24 (최대!)"):"<b>거리 ≒ "+d.toFixed(2)+"</b>");return{svg:s,text:t}}};
+const M96={v:"m",H:272,min:-.5,max:1.25,step:.125,start:-.5,stops:[0,.75],draw(m){const P=plane(-2.4,4.6,-2,3.2,272),f=x=>1+m*(x-3),d=Math.abs(1-3*m)/Math.hypot(m,1),ok=Math.abs(d-1)<1e-9;
+const hx=-m*(1-3*m)/(1+m*m),hy=f(hx);
+const x0=Math.abs(m)>1e-9?Math.max(-2.4,Math.min(3-3/m,3+2.2/m)):-2.4,x1=Math.abs(m)>1e-9?Math.min(4.6,Math.max(3-3/m,3+2.2/m)):4.6;
+const s=P.axes+'<path d="M'+P.X(x0)+' '+P.Y(f(x0))+'L'+P.X(x1)+' '+P.Y(f(x1))+'" stroke="'+(ok?"#d0342c":"var(--main)")+'" stroke-width="3"/><path d="M'+P.X(0)+' '+P.Y(0)+'L'+P.X(hx)+' '+P.Y(hy)+'" stroke="#d0342c" stroke-width="2.5"/>'+P.dot(hx,hy,"var(--main)")+P.dot(3,1,"#2747c9")+P.tx(3,1,"(3, 1)",4,-10);
+const t="기울기 m = "+frac(m)+"<br>"+(ok?RED("거리 = 1 !"):"<b>거리 ≒ "+d.toFixed(2)+"</b>");return{svg:s,text:t}}};
+function move(card,o){mover(card,o);card.querySelector(".sl b").textContent=o.v+"의 값을 움직여 보세요"}
+
+/* 좌표 그림 도우미: 점·선분·직선을 주면 범위를 잡아 그려요 */
+function fg(o){const N=o.pts||{},V=p=>typeof p=="string"?N[p]:p;
+const all=Object.values(N).concat(o.view||[]);if(o.axes!==false)all.push([0,0]);
+let x0=Math.min(...all.map(p=>p[0])),x1=Math.max(...all.map(p=>p[0])),y0=Math.min(...all.map(p=>p[1])),y1=Math.max(...all.map(p=>p[1]));
+let w=Math.max(x1-x0,1),h=Math.max(y1-y0,1);const pad=Math.max(w,h)*.17;x0-=pad;x1+=pad;y0-=pad;y1+=pad;w=x1-x0;h=y1-y0;
+if(h/w>.95){const add=(h/.95-w)/2;x0-=add;x1+=add}else if(h/w<.45){const add=(w*.45-h)/2;y0-=add;y1+=add}
+return geo(x0,x1,y0,y1,o.axes!==false,g=>{let s="";
+for(const [ps,col] of o.poly||[])s+=g.poly(ps.map(V),col||C1,.17);
+for(const [a,b,c,col,lab,at] of o.lines||[]){const P=[];if(b){for(const x of [x0,x1]){const y=-(a*x+c)/b;if(y>=y0&&y<=y1)P.push([x,y])}}if(a){for(const y of [y0,y1]){const x=-(b*y+c)/a;if(x>x0&&x<x1)P.push([x,y])}}
+if(P.length>1){s+=g.seg(P[0],P[1],col||C1,2.2);if(lab){const t=at==null?.9:at;s+=g.text([P[0][0]+(P[1][0]-P[0][0])*t,P[0][1]+(P[1][1]-P[0][1])*t],lab,14,-4,col||C1)}}}
+for(const [a,b] of o.dash||[])s+=g.dash(V(a),V(b),"var(--ink)");
+for(const [a,b,col] of o.seg||[])s+=g.seg(V(a),V(b),col);
+for(const [a,b] of o.red||[])s+=g.seg(V(a),V(b),RD,2.6);
+for(const [a,b,n] of o.eq||[])s+=g.eq(V(a),V(b),n||2);
+for(const [a,v,b] of o.right||[])s+=g.right(V(a),V(v),V(b));
+for(const [a,b,t,dx,dy,col] of o.len||[]){const A=V(a),B=V(b);s+=g.text([(A[0]+B[0])/2,(A[1]+B[1])/2],t,dx||0,dy||0,col||RD)}
+const E=Object.entries(N),cx=E.reduce((t,[,p])=>t+p[0],0)/(E.length||1),cy=E.reduce((t,[,p])=>t+p[1],0)/(E.length||1);
+for(const [k,p] of E){const red=(o.hot||[]).includes(k);s+=g.dot(p,red?RD:null);if(k[0]=="_")continue;
+let dx=g.X(p[0])-g.X(cx),dy=g.Y(p[1])-g.Y(cy);const d=Math.hypot(dx,dy)||1;dx=dx/d*16;dy=dy/d*16+5;
+const lab=p[2]!=null?p[2]:k;const off=(o.off||{})[k];if(off){dx=off[0];dy=off[1]}
+const half=lab.length*3.8,px=g.X(p[0])+dx;if(px-half<2)dx+=2-(px-half);if(px+half>358)dx-=px+half-358;
+s+=g.text(p,lab,dx,dy,red?RD:null)}
+for(const [p,t,col,dx,dy] of o.text||[])s+=g.text(p,t,dx||0,dy||0,col);
+return s},o.label||"그림")}
+/* 정점을 지나며 도는 직선 슬라이더. o.seg 선분, o.pts 표시할 점, o.info(m) → [설명, 강조 여부] */
+function RL(o){const [x0,x1,y0,y1]=o.view,H=Math.round(340/(x1-x0)*(y1-y0))+20;
+return {v:o.v||"m",H,min:o.min,max:o.max,step:o.step,start:o.start,stops:o.stops||[],draw(m){const P=plane(x0,x1,y0,y1,H),[px,py]=o.pt,[t,ok]=o.info(m);
+const f=x=>py+m*(x-px),ends=[];for(const x of [x0,x1])if(f(x)>=y0&&f(x)<=y1)ends.push([x,f(x)]);if(Math.abs(m)>1e-9)for(const y of [y0,y1]){const x=px+(y-py)/m;if(x>x0&&x<x1)ends.push([x,y])}
+let s=P.axes;for(const [a,b] of o.seg||[])s+='<path d="M'+P.X(a[0])+' '+P.Y(a[1])+'L'+P.X(b[0])+' '+P.Y(b[1])+'" stroke="#d9772b" stroke-width="4" fill="none"/>';
+if(ends.length>1)s+='<path d="M'+P.X(ends[0][0])+' '+P.Y(ends[0][1])+'L'+P.X(ends[1][0])+' '+P.Y(ends[1][1])+'" stroke="'+(ok?"#d0342c":"var(--main)")+'" stroke-width="3" fill="none"/>';
+for(const [x,y,l,dx,dy] of o.pts||[])s+=P.dot(x,y,"#2747c9")+P.tx(x,y,l,dx||0,dy==null?-9:dy);s+=P.dot(px,py,"#d0342c");
+return{svg:s,text:(o.v||"m")+" = "+frac(m)+"<br>"+(ok?RED(t):"<b>"+t+"</b>")}}}}
+const Q={
+12:{h:r`세 변의 길이를 구하면 어떤 삼각형일까요?`,
+p:r`세 점 $A(2,1),\ B(-2,3),\ C(0,-3)$
+구하는 것: 삼각형 $ABC$ 의 외접원의 반지름의 길이`,
+d:r`① 세 변의 길이의 제곱 구하기 ② 삼각형의 모양 확인 ③ 외심의 위치 → 반지름`,
+s:r`먼저 세 변의 길이를 제곱해서 구해요.
+(근호가 없어져서 비교하기 편해요)
+$$\overline{AB}^2=(-4)^2+2^2=20$$
+$$\overline{AC}^2=(-2)^2+(-4)^2=20$$
+$$\overline{BC}^2=2^2+(-6)^2=40$$
+$\overline{BC}^2=\overline{AB}^2+\overline{AC}^2$ 이므로 $\angle A=90^\circ$ 인 직각이등변삼각형
+@G
+직각삼각형의 외심은 **빗변의 중점**
+$\overline{BC}$ 의 중점은 $P(-1,0)$
+반지름은 $\overline{PA}$
+$$\overline{PA}=\sqrt{3^2+1^2}=\sqrt{10}$$
+**다른 풀이**
+직각삼각형이 아니면 외심 $P(x,y)$ 로 놓고 $\overline{PA}^2=\overline{PB}^2=\overline{PC}^2$ 을 풀어요.`,
+g:F12,k:r`외접원 문제는 **삼각형의 모양부터** 확인.
+직각삼각형이면 외심 = 빗변의 중점`,a:r`⑤ $\sqrt{10}$`},
+19:{h:r`중선 $AM$ 의 길이를 구하는 정리는?`,
+p:r`$\overline{AB}=6,\ \overline{BC}=10,\ \overline{CA}=10$
+점 $M$ 은 변 $BC$ 의 중점
+구하는 것: $\overline{AM}$`,
+d:r`① $\overline{BM}$ 구하기 ② 중선정리 세우기 ③ $\overline{AM}$ 구하기`,
+s:r`$M$ 이 중점이므로
+$$\overline{BM}=\overline{CM}=5$$
+@G
+중선이 보이면 **중선정리**
+$$\overline{AB}^2+\overline{AC}^2=2\left(\overline{AM}^2+\overline{BM}^2\right)$$
+$$6^2+10^2=2\left(\overline{AM}^2+5^2\right)$$
+$$68=\overline{AM}^2+25$$
+$$\overline{AM}^2=43$$
+$\overline{AM}>0$ 이므로
+$$\therefore\ \overline{AM}=\sqrt{43}$$`,
+g:F19,k:r`(왼쪽)² + (오른쪽)² = 2{(중선)² + (밑변의 절반)²}`,a:r`④ $\sqrt{43}$`},
+30:{h:r`$\overline{AP}:\overline{BP}$ 는 얼마일까요?`,
+p:r`$A(-2,1),\ B(8,6)$
+점 $P(a,b)$ 는 선분 $AB$ 위의 점
+$2\overline{AP}=3\overline{BP}$
+구하는 것: $ab$`,
+d:r`① 길이의 비 구하기 ② 그림에 비 표시 ③ 내분점의 좌표`,
+s:r`$2\overline{AP}=3\overline{BP}$ 이므로
+$$\overline{AP}:\overline{BP}=3:2$$
+@G
+$P$ 는 선분 $AB$ 를 $3:2$ 로 내분하는 점
+그림처럼 **5칸 중 A에서 3칸**
+$x$좌표는 $-2$ 에서 $8$ 까지 $10$ 만큼이니 한 칸에 $2$
+$$a=-2+2\times3=4$$
+$y$좌표는 $1$ 에서 $6$ 까지 $5$ 만큼이니 한 칸에 $1$
+$$b=1+1\times3=4$$
+$$\therefore\ ab=16$$
+**다른 풀이**
+$$P\left(\dfrac{3\times8+2\times(-2)}{3+2},\ \dfrac{3\times6+2\times1}{3+2}\right)=P(4,4)$$`,
+g:F30,c:r`$2:3$ 이 아니에요!
+$2\overline{AP}=3\overline{BP}$ 는 $\overline{AP}$ 가 더 긴 거예요.`,k:r`내분은 **몇 칸 중 몇 칸**인지 그림으로`,a:r`① $16$`},
+48:{h:r`어느 꼭짓점을 원점에 두면 편할까요?`,
+p:r`직사각형 $ABCD$
+$\overline{AB}=12,\ \overline{AD}=6$
+$M$ 은 두 대각선의 교점
+$G$ 는 삼각형 $ABC$, $G'$ 은 삼각형 $CDM$ 의 무게중심
+구하는 것: $\overline{GG'}$`,
+d:r`① $B$ 를 원점으로 좌표 잡기 ② $M$ 의 좌표 ③ 두 무게중심 ④ 두 점 사이의 거리`,
+s:r`$B$ 를 원점, $\overline{BC}$ 를 $x$축 위에 놓아요.
+@G
+$M$ 은 $\overline{AC}$ 의 중점
+$$M(3,\,6)$$
+무게중심은 세 꼭짓점 좌표의 **평균**
+$$G\left(\dfrac{0+0+6}{3},\ \dfrac{12+0+0}{3}\right)=G(2,4)$$
+$$G'\left(\dfrac{6+6+3}{3},\ \dfrac{0+12+6}{3}\right)=G'(5,6)$$
+$$\overline{GG'}=\sqrt{3^2+2^2}=\sqrt{13}$$`,
+g:F48,k:r`도형만 있으면 **좌표를 직접 잡기**
+꼭짓점은 원점, 변은 축 위에`,a:r`② $\sqrt{13}$`},
+63:{h:r`직사각형을 이등분하는 직선은 어떤 점을 지날까요?`,
+p:r`두 직사각형
+직선 $ax-6y+b=0$ 이 두 넓이를 동시에 이등분
+구하는 것: $a+b$`,
+d:r`① 두 직사각형의 중심 구하기 ② 두 중심을 지나는 직선 ③ $a,b$ 비교`,
+s:r`직사각형은 **중심(대각선의 교점)** 을 지나는 직선이 넓이를 이등분해요.
+오른쪽 직사각형의 중심
+$$\left(\dfrac{1+3}{2},\ \dfrac{1+5}{2}\right)=(2,3)$$
+왼쪽 직사각형의 중심
+$$\left(\dfrac{-6-2}{2},\ \dfrac{-3-1}{2}\right)=(-4,-2)$$
+@G
+두 직사각형을 동시에 이등분
+→ **두 중심을 모두 지나는 직선**
+$$(\text{기울기})=\dfrac{3-(-2)}{2-(-4)}=\dfrac56$$
+$$y-3=\dfrac56(x-2)$$
+양변에 $6$ 을 곱해 정리하면
+$$5x-6y+8=0$$
+$a=5,~~b=8$
+$$\therefore\ a+b=13$$`,
+g:F63,k:r`넓이 이등분 → **중심을 지난다**`,a:r`$13$`},
+65:{h:r`높이가 같은 두 삼각형, 넓이의 비는?`,
+p:r`$A(1,3),\ B(-4,-1),\ C(5,-4)$
+$D$ 는 선분 $BC$ 위의 점
+$\triangle ABD:\triangle ADC=2:1$
+구하는 것: 직선 $AD$ 의 방정식`,
+d:r`① 넓이의 비 → 밑변의 비 ② 점 $D$ (내분점) ③ 두 점 $A,D$ 를 지나는 직선`,
+s:r`두 삼각형은 꼭짓점 $A$ 에서 내린 높이가 같으므로
+$$\overline{BD}:\overline{DC}=2:1$$
+@G
+$D$ 는 선분 $BC$ 를 $2:1$ 로 내분하는 점
+$x$좌표: $-4$ 에서 $5$ 까지 $9$ → 한 칸에 $3$
+$y$좌표: $-1$ 에서 $-4$ 까지 $-3$ → 한 칸에 $-1$
+두 칸을 가면
+$$D(-4+6,\ -1-2)=D(2,-3)$$
+$$(\text{직선 }AD\text{의 기울기})=\dfrac{-3-3}{2-1}=-6$$
+$$y-3=-6(x-1)$$
+$$\therefore\ y=-6x+9$$`,
+g:F65,k:r`높이가 같은 삼각형: **넓이의 비 = 밑변의 비**`,a:r`$y=-6x+9$`},
+76:{h:r`마름모의 두 대각선은 어떤 관계일까요?`,
+p:r`마름모 $ABCD$
+$A(1,5),\ C(7,1)$
+직선 $l$ (두 점 $B,D$ 를 지남): $ax+2y+b=0$
+구하는 것: $a+b$`,
+d:r`① $\overline{AC}$ 의 중점 ② 수직인 기울기 ③ 직선 $l$ ④ $a,b$ 비교`,
+s:r`마름모의 두 대각선은 **서로를 수직이등분**해요.
+$l$ 은 선분 $AC$ 의 수직이등분선!
+@G
+$\overline{AC}$ 의 중점
+$$M(4,\,3)$$
+직선 $AC$ 의 기울기
+$$\dfrac{1-5}{7-1}=-\dfrac23$$
+수직이면 기울기의 곱이 $-1$ 이므로
+$l$ 의 기울기는 $\dfrac32$
+$$y-3=\dfrac32(x-4)$$
+$$3x-2y-6=0$$
+$ax+2y+b=0$ 에서
+$y$의 계수가 $2$ 가 되게 맞추면
+$$-3x+2y+6=0$$
+$a=-3,~~b=6$
+$$\therefore\ a+b=3$$`,
+g:F76,c:r`$a=3,~~b=-6$ 이 아니에요!
+$y$의 계수를 문제의 식과 똑같이 $+2$ 로 맞춘 뒤 비교해요.`,k:r`수직이등분선 = **중점** 을 지나고 **기울기의 곱** $-1$`,a:r`① $3$`},
+90:{h:r`직선을 돌려 보면 언제 거리가 최대일까요?`,
+p:r`두 직선 $x+y-2=0,\ 2x-y-4=0$ 의 교점을 지나는 직선
+구하는 것: 점 $(1,-2)$ 와의 거리의 최댓값`,
+d:r`① 교점 구하기 ② 거리가 최대인 순간 찾기 ③ 두 점 사이의 거리`,
+s:r`두 식을 더하면
+$$3x-6=0$$
+$x=2,~~y=0$
+이 직선은 항상 **정점** $(2,0)$ 을 지나요.
+점 $(1,-2)$ 에서 직선에 내린 수선의 길이는
+정점까지의 거리보다 길 수 없어요.
+@G
+직선이 두 점 $(1,-2),\ (2,0)$ 을 잇는 선분과
+**수직**일 때 최대
+$$(\text{최댓값})=\sqrt{(2-1)^2+(0+2)^2}=\sqrt5$$`,
+g:F90,sl:c=>move(c,M90),k:r`정점을 지나는 직선과의 거리의 최댓값
+= **점과 정점 사이의 거리**`,a:r`$\sqrt5$`},
+96:{h:r`기울기를 $m$ 으로 놓고, 원점과의 거리를 식으로 쓰면?`,
+p:r`점 $(3,1)$ 을 지나는 직선
+원점과의 거리가 $1$
+구하는 것: 모든 직선의 기울기의 합`,
+d:r`① 기울기를 $m$ 으로 직선 세우기 ② 점과 직선 사이의 거리 ③ 양변 제곱 ④ 합`,
+s:r`기울기를 $m$ 이라 하면
+$$y-1=m(x-3)$$
+$$mx-y-3m+1=0$$
+원점과의 거리가 $1$ 이므로
+$$\dfrac{|-3m+1|}{\sqrt{m^2+1}}=1$$
+$$|-3m+1|=\sqrt{m^2+1}$$
+양변을 제곱하면
+$$9m^2-6m+1=m^2+1$$
+$$2m(4m-3)=0$$
+$m=0$ 또는 $m=\dfrac34$
+@G
+거리가 $1$ 인 직선은 **2개**예요.
+$$\therefore\ 0+\dfrac34=\dfrac34$$`,
+g:F96,sl:c=>move(c,M96),c:r`세로선 $x=3$ 은 원점과의 거리가 $3$ 이라
+해당되지 않아요.`,k:r`직선은 $ax+by+c=0$ 꼴로 바꾼 뒤 거리 공식`,a:r`③ $\dfrac34$`},
+105:{h:r`각의 이등분선 위의 점의 특징은?`,
+p:r`두 직선 $x+2y-3=0,\ 2x+y-3=0$
+이 두 직선이 이루는 각의 이등분선 중 기울기가 음수인 직선
+구하는 것: 그 직선과 $x$축과 $y$축으로 둘러싸인 넓이`,
+d:r`① 거리가 같은 점 $(x,y)$ ② 절댓값 풀기 (2개) ③ 기울기가 음수인 것 ④ 넓이`,
+s:r`이등분선 위의 점 $(x,y)$ 는
+두 직선까지의 **거리가 같아요.**
+$$\dfrac{|x+2y-3|}{\sqrt5}=\dfrac{|2x+y-3|}{\sqrt5}$$
+$$x+2y-3=\pm(2x+y-3)$$
+i) $+$ 일 때
+$$y=x$$
+ii) $-$ 일 때
+$$x+y-2=0$$
+@G
+기울기가 음수인 직선은 $x+y=2$
+$x$절편 $2$, $y$절편 $2$ 이므로
+$$(\text{넓이})=\dfrac12\times2\times2=2$$`,
+g:F105,k:r`각의 이등분선 → **두 직선까지의 거리가 같다**
+이등분선은 2개, 조건에 맞는 것 고르기`,a:r`③ $2$`}
+};
+Object.assign(Q,{
+1:{h:r`세 변의 길이는 어떤 공식으로 구할까요?`,
+p:r`세 점 $A(-1,2),\ B(2,6),\ C(5,2)$
+구하는 것: 삼각형 $ABC$ 의 둘레의 길이`,
+d:r`① 두 점 사이의 거리 3번 ② 모두 더하기`,
+s:r`두 점 사이의 거리는 **(x의 차)² + (y의 차)²** 에 근호를 씌워요.
+@G
+$$\overline{AB}=\sqrt{3^2+4^2}=5$$
+$$\overline{BC}=\sqrt{3^2+(-4)^2}=5$$
+$$\overline{CA}=\sqrt{6^2+0^2}=6$$
+$$\therefore\ 5+5+6=16$$`,
+g:fg({pts:{A:[-1,2,"A(-1, 2)"],B:[2,6,"B(2, 6)"],C:[5,2,"C(5, 2)"]},seg:[["A","B"],["B","C"],["C","A"]],len:[["A","B","5",-12],["B","C","5",12],["C","A","6",0,16]]}),
+k:r`거리 = $\sqrt{(x\text{의 차})^2+(y\text{의 차})^2}$`,a:r`① $16$`},
+2:{h:r`원점과 점 사이의 거리를 $a$ 로 나타내면?`,
+p:r`점 $P(a,\ a+1)$
+$\overline{OP}=5$
+구하는 것: 양수 $a$`,
+d:r`① $\overline{OP}^2$ 세우기 ② 이차방정식 풀기 ③ 양수 고르기`,
+s:r`근호를 없애려고 **제곱**해서 식을 세워요.
+$$\overline{OP}^2=a^2+(a+1)^2=25$$
+$$2a^2+2a-24=0$$
+$$(a+4)(a-3)=0$$
+$a$ 는 양수이므로
+$$\therefore\ a=3$$`,
+c:r`$a=-4$ 도 거리는 $5$ 지만 **양수**라는 조건 때문에 버려요.`,k:r`거리 조건은 **양변을 제곱**`,a:r`① $3$`},
+3:{h:r`거리의 제곱을 $t$ 로 나타내면?`,
+p:r`$A(2,t),\ B(1-t,\ 1)$
+$\overline{AB}=\sqrt{20}$
+구하는 것: 양수 $t$`,
+d:r`① $\overline{AB}^2$ 세우기 ② 정리해서 $t$ 구하기`,
+s:r`$x$의 차는 $(1-t)-2=-1-t$
+$y$의 차는 $1-t$
+$$\overline{AB}^2=(t+1)^2+(t-1)^2=20$$
+$$2t^2+2=20$$
+$$t^2=9$$
+$t$ 는 양수이므로
+$$\therefore\ t=3$$`,
+k:r`차를 먼저 따로 구하면 부호 실수가 없어요.`,a:r`$3$`},
+4:{h:r`거리의 제곱을 $a$ 로 나타내면?`,
+p:r`$A(3,3),\ B(a,-2)$
+$\overline{AB}=5\sqrt2$
+구하는 것: 모든 $a$ 의 값의 합`,
+d:r`① $\overline{AB}^2$ 세우기 ② $a$ 구하기 ③ 합`,
+s:r`$$\overline{AB}^2=(a-3)^2+(-5)^2=50$$
+$$(a-3)^2=25$$
+$$a-3=\pm5$$
+$a=8$ 또는 $a=-2$
+$$\therefore\ 8+(-2)=6$$
+@G`,
+g:fg({pts:{A:[3,3,"A(3, 3)"],P:[-2,-2,"(-2, -2)"],Q:[8,-2,"(8, -2)"]},seg:[["A","P"],["A","Q"]],eq:[["A","P"],["A","Q"]],lines:[[0,1,2,"var(--sub)"]]}),
+k:r`거리가 같은 점은 **양쪽에 2개** 나올 수 있어요.`,a:r`$6$`},
+5:{h:r`$\overline{AB}=2\overline{CD}$ 를 제곱하면?`,
+p:r`$A(1,-a),\ B(a,-1),\ C(0,0),\ D(2,-2)$
+$\overline{AB}=2\,\overline{CD}$
+구하는 것: 양수 $a$`,
+d:r`① $\overline{AB}^2,\ \overline{CD}^2$ ② $\overline{AB}^2=4\,\overline{CD}^2$`,
+s:r`$$\overline{AB}^2=(a-1)^2+(a-1)^2=2(a-1)^2$$
+$$\overline{CD}^2=2^2+(-2)^2=8$$
+$\overline{AB}=2\overline{CD}$ 를 제곱하면 $\overline{AB}^2=4\,\overline{CD}^2$
+$$2(a-1)^2=32$$
+$$(a-1)^2=16$$
+$a=5$ 또는 $a=-3$
+$$\therefore\ a=5$$`,
+c:r`제곱할 때 $2$ 도 함께 제곱해서 $4$ 가 돼요.`,k:r`$\overline{AB}=k\,\overline{CD}$ ⇔ $\overline{AB}^2=k^2\,\overline{CD}^2$`,a:r`$5$`},
+6:{h:r`"거리가 $4$ 이하"를 부등식으로 쓰면?`,
+p:r`$A(3,t),\ B(t,7)$
+$\overline{AB}\le 4$
+구하는 것: 정수 $t$ 의 개수`,
+d:r`① $\overline{AB}^2\le16$ ② 이차부등식 ③ 정수 세기`,
+s:r`거리는 $0$ 이상이므로 양변을 제곱해도 부등호 방향이 그대로예요.
+$$(t-3)^2+(7-t)^2\le16$$
+$$2t^2-20t+42\le0$$
+$$t^2-10t+21\le0$$
+$$(t-3)(t-7)\le0$$
+$$3\le t\le7$$
+정수 $t$ 는 $3,\,4,\,5,\,6,\,7$
+$$\therefore\ 5\text{개}$$`,
+k:r`거리의 범위 → **제곱**해서 이차부등식`,a:r`$5$`},
+7:{h:r`$x$축 위의 점은 어떻게 놓을까요?`,
+p:r`$A(-1,2),\ B(0,1)$
+점 $P$ 는 $x$축 위의 점
+$\overline{AP}=\overline{BP}$
+구하는 것: $\overline{OP}$`,
+d:r`① $P(a,0)$ ② $\overline{AP}^2=\overline{BP}^2$ ③ $\overline{OP}$`,
+s:r`$x$축 위의 점이므로 $P(a,0)$
+$$(a+1)^2+4=a^2+1$$
+$a^2$ 이 지워져요.
+$$2a+5=1$$
+$$a=-2$$
+@G
+$$\therefore\ \overline{OP}=2$$`,
+g:fg({pts:{A:[-1,2,"A(-1, 2)"],B:[0,1,"B"],P:[-2,0,"P(-2, 0)"]},hot:["P"],seg:[["P","A"],["P","B"]],eq:[["P","A"],["P","B"]]}),
+c:r`구하는 것은 점의 좌표 $-2$ 가 아니라 **길이** $2$ 예요.`,k:r`$x$축 위의 점 $(a,0)$
+$y$축 위의 점 $(0,b)$`,a:r`$2$`},
+8:{h:r`$y$축 위의 점은 어떻게 놓을까요?`,
+p:r`$A(-2,1),\ B(4,3)$
+점 $P$ 는 $y$축 위의 점
+$\overline{AP}=\overline{BP}$
+구하는 것: 점 $P$ 의 $y$좌표`,
+d:r`① $P(0,b)$ ② $\overline{AP}^2=\overline{BP}^2$`,
+s:r`$y$축 위의 점이므로 $P(0,b)$
+$$4+(b-1)^2=16+(b-3)^2$$
+$$-2b+5=-6b+25$$
+$$4b=20$$
+$$\therefore\ b=5$$
+@G`,
+g:fg({pts:{A:[-2,1,"A(-2, 1)"],B:[4,3,"B(4, 3)"],P:[0,5,"P(0, 5)"]},hot:["P"],seg:[["P","A"],["P","B"]],eq:[["P","A"],["P","B"]]}),
+sl:c=>move(c,M8),k:r`같은 거리 → $\overline{AP}^2=\overline{BP}^2$
+이차항이 지워져 일차방정식!`,a:r`⑤ $5$`},
+9:{h:r`$A$ 를 원점에 두면 세 지점의 좌표는?`,
+p:r`$B$ 는 $A$ 에서 동쪽 $4$ km
+$C$ 는 $A$ 에서 동쪽 $1$ km, 북쪽 $1$ km
+분수대 $P$ 는 세 지점에서 같은 거리
+구하는 것: 분수대와 각 지점 사이의 거리`,
+d:r`① 좌표 잡기 ② $\overline{PA}=\overline{PB}=\overline{PC}$ ③ 거리`,
+s:r`동쪽을 $x$축, 북쪽을 $y$축의 양의 방향으로 잡아요.
+$$A(0,0),\ B(4,0),\ C(1,1)$$
+분수대를 $P(x,y)$ 라 하면
+$\overline{PA}^2=\overline{PB}^2$ 에서
+$$x^2=(x-4)^2$$
+$$x=2$$
+$\overline{PA}^2=\overline{PC}^2$ 에서
+$$x^2+y^2=(x-1)^2+(y-1)^2$$
+$$x+y=1$$
+$$y=-1$$
+@G
+$$\therefore\ \overline{PA}=\sqrt{2^2+1^2}=\sqrt5\ (\text{km})$$`,
+g:fg({pts:{A:[0,0],B:[4,0],C:[1,1],P:[2,-1,"P(2, -1)"]},hot:["P"],red:[["P","A"],["P","B"],["P","C"]],eq:[["P","A"],["P","B"],["P","C"]],off:{A:[-10,-8]}}),
+k:r`생활 문제 → **좌표를 직접 잡기**
+세 점에서 같은 거리 = 외심`,a:r`$\sqrt5$ km`},
+10:{h:r`직선 $y=2x$ 위의 점은 문자 하나로 어떻게 쓸까요?`,
+p:r`$A(2,3),\ B(-1,0)$
+점 $P$ 는 직선 $y=2x$ 위의 점
+$\overline{AP}=\overline{BP}$
+구하는 것: 점 $P$ 의 좌표`,
+d:r`① $P(a,2a)$ ② $\overline{AP}^2=\overline{BP}^2$`,
+s:r`$y=2x$ 위의 점이므로 $P(a,\,2a)$
+$$(a-2)^2+(2a-3)^2=(a+1)^2+(2a)^2$$
+$$5a^2-16a+13=5a^2+2a+1$$
+$$18a=12$$
+$$a=\dfrac23$$
+$$\therefore\ P\left(\dfrac23,\ \dfrac43\right)$$
+@G`,
+g:fg({pts:{A:[2,3,"A(2, 3)"],B:[-1,0,"B(-1, 0)"],P:[2/3,4/3,"P"]},hot:["P"],lines:[[2,-1,0,null,"y=2x"]],seg:[["P","A"],["P","B"]],eq:[["P","A"],["P","B"]]}),
+k:r`직선 위의 점은 **한 문자로**`,a:r`② $\left(\dfrac23,\ \dfrac43\right)$`},
+11:{h:r`두 점 $A,B$ 가 모두 $y$축 위에 있어요. 같은 거리인 점들은 어디에 있을까요?`,
+p:r`$A(0,5),\ B(0,9)$
+$\overline{PA}=\overline{PB}$ 인 점 $P(a,b)$
+$\overline{OP}=10$
+구하는 것: $a^2-b^2$`,
+d:r`① $b$ 구하기 ② $\overline{OP}^2=100$ ③ 계산`,
+s:r`$A,B$ 에서 같은 거리인 점은 선분 $AB$ 의 **수직이등분선** 위에 있어요.
+@G
+$$b=\dfrac{5+9}{2}=7$$
+$\overline{OP}=10$ 이므로
+$$a^2+7^2=100$$
+$$a^2=51$$
+$$\therefore\ a^2-b^2=51-49=2$$`,
+g:fg({pts:{A:[0,5,"A(0, 5)"],B:[0,9,"B(0, 9)"],P:[7.14,7,"P(a, 7)"],O:[0,0,""]},hot:["P"],lines:[[0,1,-7,null,"y=7"]],seg:[["P","A"],["P","B"],["O","P"]],eq:[["P","A"],["P","B"]],len:[["O","P","10",12,6]]}),
+k:r`같은 거리의 점 → **수직이등분선**`,a:r`① $2$`},
+13:{h:r`세 변의 길이의 제곱을 비교하면?`,
+p:r`$A(-1,1),\ B(1,4),\ C(4,2)$
+구하는 것: 삼각형 $ABC$ 의 모양`,
+d:r`① 세 변의 길이의 제곱 ② 관계 확인`,
+s:r`$$\overline{AB}^2=2^2+3^2=13$$
+$$\overline{BC}^2=3^2+(-2)^2=13$$
+$$\overline{CA}^2=5^2+1^2=26$$
+@G
+$\overline{AB}=\overline{BC}$ 이고
+$\overline{CA}^2=\overline{AB}^2+\overline{BC}^2$ 이므로
+$$\therefore\ \angle B=90^\circ \text{ 인 직각이등변삼각형}$$`,
+g:fg({pts:{A:[-1,1,"A(-1, 1)"],B:[1,4,"B(1, 4)"],C:[4,2,"C(4, 2)"]},seg:[["A","B"],["B","C"],["C","A"]],eq:[["A","B"],["B","C"]],right:[["A","B","C"]]}),
+c:r`이등변삼각형에서 멈추면 안 돼요.
+**직각**인지까지 꼭 확인!`,k:r`모양 판단: **같은 변**이 있나, **피타고라스**가 되나`,a:r`⑤ $\angle B=90^\circ$ 인 직각이등변삼각형`},
+14:{h:r`$\overline{AB}=\overline{AC}$ 를 제곱한 식으로 쓰면?`,
+p:r`$A(1,1),\ B(4,5),\ C(a,4)$
+$\overline{AB}=\overline{AC}$
+구하는 것: 양수 $a$`,
+d:r`① $\overline{AB}^2=\overline{AC}^2$ ② 양수 고르기`,
+s:r`$$\overline{AB}^2=3^2+4^2=25$$
+$$\overline{AC}^2=(a-1)^2+3^2$$
+$$(a-1)^2+9=25$$
+$$(a-1)^2=16$$
+$a=5$ 또는 $a=-3$
+@G
+$$\therefore\ a=5$$`,
+g:fg({pts:{A:[1,1,"A(1, 1)"],B:[4,5,"B(4, 5)"],C:[5,4,"C(5, 4)"]},seg:[["A","B"],["A","C"],["B","C"]],eq:[["A","B"],["A","C"]]}),
+k:r`이등변삼각형 → 같은 두 변의 **제곱**이 같다`,a:r`⑤ $5$`},
+15:{h:r`$\angle A=90^\circ$ 이면 빗변은 어느 변일까요?`,
+p:r`$A(1,1),\ B(3,2),\ C(a,5)$
+$\angle A=90^\circ$
+구하는 것: $a$`,
+d:r`① 세 변의 제곱 ② $\overline{BC}^2=\overline{AB}^2+\overline{AC}^2$`,
+s:r`$\angle A=90^\circ$ 이므로 빗변은 $\overline{BC}$
+$$\overline{AB}^2=5$$
+$$\overline{AC}^2=(a-1)^2+16$$
+$$\overline{BC}^2=(a-3)^2+9$$
+피타고라스 정리에 넣으면
+$$(a-3)^2+9=5+(a-1)^2+16$$
+$$-6a+18=-2a+22$$
+$$\therefore\ a=-1$$
+@G`,
+g:fg({pts:{A:[1,1,"A(1, 1)"],B:[3,2,"B(3, 2)"],C:[-1,5,"C(-1, 5)"]},seg:[["A","B"],["B","C"],["C","A"]],right:[["B","A","C"]]}),
+k:r`직각인 꼭짓점의 **마주 보는 변**이 빗변`,a:r`③ $-1$`},
+16:{h:r`$\angle A=90^\circ$ 를 세 변의 길이로 나타내면?`,
+p:r`$O(0,0),\ A(a,2),\ B(6,-2)$
+$\angle A=90^\circ$
+구하는 것: 모든 $a$ 의 값의 합`,
+d:r`① 세 변의 제곱 ② $\overline{OB}^2=\overline{OA}^2+\overline{AB}^2$`,
+s:r`빗변은 $\overline{OB}$
+$$\overline{OB}^2=40$$
+$$\overline{OA}^2=a^2+4$$
+$$\overline{AB}^2=(a-6)^2+16$$
+$$40=(a^2+4)+(a-6)^2+16$$
+$$a^2-6a+8=0$$
+$$(a-2)(a-4)=0$$
+$a=2$ 또는 $a=4$
+@G
+$$\therefore\ 2+4=6$$`,
+g:fg({pts:{O:[0,0],A:[2,2,"(2, 2)"],D:[4,2,"(4, 2)"],B:[6,-2,"B(6, -2)"]},seg:[["O","B"],["O","A"],["A","B"],["O","D"],["D","B"]],right:[["O","A","B"],["O","D","B"]]}),
+k:r`합만 물으면 **근과 계수의 관계**로 바로 $6$`,a:r`③ $6$`},
+17:{h:r`세 변의 길이의 제곱을 $a,b$ 로 나타내면?`,
+p:r`$O(0,0),\ A(a,b),\ B(a+b,\ b-a)$
+(1) 삼각형 $OAB$ 의 모양
+(2) 넓이를 $a,b$ 로 나타내기`,
+d:r`① 세 변의 제곱 ② 모양 ③ 넓이`,
+s:r`$$\overline{OA}^2=a^2+b^2$$
+$$\overline{AB}^2=b^2+(-a)^2=a^2+b^2$$
+$$\overline{OB}^2=(a+b)^2+(b-a)^2=2a^2+2b^2$$
+(1) $\overline{OA}=\overline{AB}$ 이고
+$\overline{OB}^2=\overline{OA}^2+\overline{AB}^2$ 이므로
+$\angle A=90^\circ$ **인 직각이등변삼각형**
+(2) 직각을 낀 두 변이 $\overline{OA},\ \overline{AB}$
+$$(\text{넓이})=\dfrac12\times\overline{OA}\times\overline{AB}=\dfrac{a^2+b^2}{2}$$`,
+k:r`문자가 있어도 방법은 같아요: **세 변의 제곱**`,a:r`(1) $\angle A=90^\circ$ 인 직각이등변삼각형 (2) $\dfrac{a^2+b^2}{2}$`},
+18:{h:r`정삼각형의 꼭짓점 $C$ 는 선분 $AB$ 의 어떤 선 위에 있을까요?`,
+p:r`정삼각형 $ABC$
+$A(1,2),\ B(-1,-2)$
+점 $C$ 는 제4사분면
+구하는 것: 점 $C$`,
+d:r`① $C(x,y)$ ② $\overline{CA}=\overline{CB}$ ③ $\overline{CA}=\overline{AB}$`,
+s:r`$C(x,y)$ 라 해요.
+$\overline{CA}^2=\overline{CB}^2$ 에서
+$$(x-1)^2+(y-2)^2=(x+1)^2+(y+2)^2$$
+$$x=-2y$$
+$\overline{CA}^2=\overline{AB}^2=20$ 이므로
+$$(-2y-1)^2+(y-2)^2=20$$
+$$5y^2+5=20$$
+$$y^2=3$$
+제4사분면이므로 $y=-\sqrt3$
+$$x=2\sqrt3$$
+@G
+$$\therefore\ C(2\sqrt3,\,-\sqrt3)$$`,
+g:fg({pts:{A:[1,2,"A(1, 2)"],B:[-1,-2,"B(-1, -2)"],C:[3.464,-1.732,"C"]},hot:["C"],seg:[["A","B"],["B","C"],["C","A"]],eq:[["A","B"],["B","C"],["C","A"]],lines:[[1,2,0,"var(--sub)"]]}),
+c:r`제4사분면: $x>0,\ y<0$
+$y=\sqrt3$ 은 제2사분면이라 버려요.`,k:r`정삼각형 → **세 변의 길이가 같다**`,a:r`$(2\sqrt3,\,-\sqrt3)$`},
+20:{h:r`직사각형을 좌표평면에 놓고 $\overline{PA}^2+\overline{PC}^2$ 을 써 볼까요?`,
+p:r`직사각형 $ABCD$ 와 점 $P$
+$\overline{PA}=3,\ \overline{PB}=4,\ \overline{PC}=5$
+구하는 것: $\overline{PD}$`,
+d:r`① 좌표 잡기 ② 거리의 제곱 비교 ③ $\overline{PD}$`,
+s:r`직사각형에서는 점 $P$ 가 어디에 있어도
+$\overline{PA}^2+\overline{PC}^2=\overline{PB}^2+\overline{PD}^2$
+@G
+$B(0,0),\ C(a,0),\ A(0,b),\ D(a,b),\ P(x,y)$ 로 놓으면
+양쪽 모두 $x^2+(x-a)^2+y^2+(y-b)^2$ 이에요.
+$$3^2+5^2=4^2+\overline{PD}^2$$
+$$\overline{PD}^2=18$$
+$$\therefore\ \overline{PD}=3\sqrt2$$`,
+g:fg({axes:false,pts:{A:[0,4],B:[0,0],C:[6,0],D:[6,4],P:[2.2,2.4]},hot:["P"],seg:[["A","B"],["B","C"],["C","D"],["D","A"]],red:[["P","A"],["P","C"]],dash:[["P","B"],["P","D"]]}),
+k:r`직사각형: **마주 보는 꼭짓점끼리** 제곱의 합이 같다`,a:r`④ $3\sqrt2$`},
+21:{h:r`중선 $AM$ 이 보이면 어떤 정리를 쓸까요?`,
+p:r`$\overline{AB}=6,\ \overline{AC}=8,\ \overline{AM}=5$
+$M$ 은 $\overline{BC}$ 의 중점
+구하는 것: $\overline{BC}$`,
+d:r`① 중선정리 ② $\overline{BM}$ ③ $\overline{BC}=2\overline{BM}$`,
+s:r`@G
+**중선정리**
+$$\overline{AB}^2+\overline{AC}^2=2\left(\overline{AM}^2+\overline{BM}^2\right)$$
+$$36+64=2\left(25+\overline{BM}^2\right)$$
+$$\overline{BM}^2=25$$
+$$\overline{BM}=5$$
+$$\therefore\ \overline{BC}=2\times5=10$$`,
+g:fg({axes:false,pts:{A:[3.6,4.8],B:[0,0],C:[10,0],M:[5,0]},seg:[["A","B"],["B","C"],["C","A"]],red:[["A","M"]],eq:[["B","M"],["M","C"]],len:[["A","B","6",-12],["A","C","8",12,-4],["A","M","5",10]]}),
+c:r`$\overline{BM}$ 은 절반! $\overline{BC}$ 는 두 배를 해야 해요.`,k:r`중선정리로 **밑변의 절반**을 구한다`,a:r`$10$`},
+22:{h:r`$M$ 이 원점이면 $\overline{AM}^2,\ \overline{BM}^2$ 은 각각 무엇일까요?`,
+p:r`$A(a,b),\ B(-c,0),\ C(c,0),\ M(0,0)$
+구하는 것: 빈칸에 알맞은 식`,
+d:r`① $\overline{AB}^2+\overline{AC}^2$ 전개 ② $\overline{AM}^2+\overline{BM}^2$`,
+s:r`@G
+$$\overline{AB}^2=(a+c)^2+b^2$$
+$$\overline{AC}^2=(a-c)^2+b^2$$
+더하면 $2ac$ 와 $-2ac$ 가 지워져요.
+$$\overline{AB}^2+\overline{AC}^2=2(a^2+b^2+c^2)$$
+$$\overline{AM}^2+\overline{BM}^2=a^2+b^2+c^2$$
+따라서 빈칸은 $a^2+b^2+c^2$`,
+g:fg({pts:{A:[2,4,"A(a, b)"],B:[-3,0,"B(-c, 0)"],C:[3,0,"C(c, 0)"],M:[0,0,"M"]},seg:[["A","B"],["A","C"],["B","C"]],red:[["A","M"]],eq:[["B","M"],["M","C"]]}),
+k:r`중선정리 증명: **중점을 원점**으로`,a:r`④ $a^2+b^2+c^2$`},
+23:{h:r`무게중심은 중선을 몇 대 몇으로 나눌까요?`,
+p:r`$G$ 는 삼각형 $ABC$ 의 무게중심
+$M$ 은 $\overline{BC}$ 의 중점
+$\overline{AB}=9,\ \overline{BC}=8,\ \overline{MG}=\sqrt5$
+구하는 것: $\overline{AC}$`,
+d:r`① $\overline{AM}$ ② 중선정리`,
+s:r`@G
+무게중심은 중선을 꼭짓점부터 $2:1$ 로 나눠요.
+$$\overline{AM}=3\,\overline{MG}=3\sqrt5$$
+$\overline{BM}=4$ 이므로 중선정리에 넣으면
+$$81+\overline{AC}^2=2(45+16)$$
+$$\overline{AC}^2=41$$
+$$\therefore\ \overline{AC}=\sqrt{41}$$`,
+g:fg({axes:false,pts:{A:[6.56,6.16],B:[0,0],C:[8,0],M:[4,0],G:[4.853,2.053]},hot:["G"],seg:[["A","B"],["B","C"],["C","A"]],red:[["A","M"]],eq:[["B","M"],["M","C"]],len:[["A","G","②",12,0],["G","M","①",12,4]]}),
+k:r`무게중심: $\overline{AG}:\overline{GM}=2:1$`,a:r`② $\sqrt{41}$`},
+24:{h:r`$D$ 를 원점에 두면 $B,C$ 의 좌표는?`,
+p:r`변 $BC$ 위의 점 $D$
+$2\overline{BD}=\overline{CD}$
+설명할 것: $2\overline{AB}^2+\overline{AC}^2=3(\overline{AD}^2+2\overline{BD}^2)$`,
+d:r`① $D$ 를 원점으로 좌표 잡기 ② 왼쪽 식 ③ 오른쪽 식 ④ 비교`,
+s:r`$\overline{BD}:\overline{DC}=1:2$ 이므로
+$D$ 를 원점, $B(-c,0),\ C(2c,0),\ A(a,b)$ 로 놓아요.
+@G
+(왼쪽)
+$$2\left\{(a+c)^2+b^2\right\}+(a-2c)^2+b^2$$
+$$=3a^2+3b^2+6c^2$$
+(오른쪽)
+$$3(a^2+b^2+2c^2)=3a^2+3b^2+6c^2$$
+두 식이 같으므로
+$$\therefore\ 2\overline{AB}^2+\overline{AC}^2=3(\overline{AD}^2+2\overline{BD}^2)$$`,
+g:fg({pts:{A:[1.6,4,"A(a, b)"],B:[-2,0,"B(-c, 0)"],C:[4,0,"C(2c, 0)"],D:[0,0,"D"]},off:{D:[11,-8]},seg:[["A","B"],["A","C"],["B","C"]],red:[["A","D"]],len:[["B","D","①",0,18],["D","C","②",0,18]]}),
+k:r`도형의 성질 증명 → **나누는 점을 원점**으로`,a:r`풀이 참조 (좌변 = 우변)`},
+25:{h:r`점들이 같은 간격이에요. $P$ 를 $0$ 으로 놓으면?`,
+p:r`$\overline{PQ}=\overline{QA}=\overline{AB}=\overline{BR}=\overline{RS}$
+구하는 것: 옳은 것 고르기`,
+d:r`① 점마다 번호 붙이기 ② ㄱ, ㄴ, ㄷ 확인`,
+s:r`왼쪽부터 차례로
+$P(0),\ Q(1),\ A(2),\ B(3),\ R(4),\ S(5)$
+ㄱ. $\overline{PR}$ 의 중점은 $\dfrac{0+4}{2}=2$ 이므로 $A$ (참)
+ㄴ. $\overline{PB}$ 를 $1:2$ 로 내분: $3$칸 중 $1$칸은 $1$ 이므로 $Q$ (참)
+ㄷ. $\overline{AS}$ 를 $2:1$ 로 내분: $3$칸 중 $2$칸은 $4$ 이므로 $R$ (참)
+따라서 옳은 것은 ㄱ, ㄴ, ㄷ`,
+k:r`같은 간격 → **번호를 붙여** 칸 세기`,a:r`⑤ ㄱ, ㄴ, ㄷ`},
+26:{h:r`$2:1$ 내분점은 $A$ 에서 몇 칸일까요?`,
+p:r`$A(2,4),\ B(5,-2)$
+선분 $AB$ 를 $2:1$ 로 내분하는 점 $(a,b)$
+구하는 것: $a+b$`,
+d:r`① 3칸으로 나누기 ② 2칸 가기`,
+s:r`$x$좌표는 $2$ 에서 $5$ 까지 $3$ → 한 칸에 $1$
+$y$좌표는 $4$ 에서 $-2$ 까지 $-6$ → 한 칸에 $-2$
+@G
+$$a=2+2=4$$
+$$b=4-4=0$$
+$$\therefore\ a+b=4$$`,
+g:fg({pts:{A:[2,4,"A(2, 4)"],P:[4,0,"(4, 0)"],B:[5,-2,"B(5, -2)"]},hot:["P"],seg:[["A","B"]],len:[["A","P","②",14,0],["P","B","①",14,0]]}),
+k:r`$2:1$ 내분 = **3칸 중 2칸**`,a:r`④ $4$`},
+27:{h:r`먼저 구해야 하는 점은 어느 것일까요?`,
+p:r`$A(5,1),\ B(-1,4)$
+$P$: 선분 $AB$ 를 $2:1$ 로 내분
+$C(a,b)$: 선분 $AP$ 의 중점
+구하는 것: $a+b$`,
+d:r`① 점 $P$ ② 선분 $AP$ 의 중점`,
+s:r`$A$ 에서 $B$ 까지 $3$칸 중 $2$칸
+$$P(1,\,3)$$
+$C$ 는 $\overline{AP}$ 의 중점
+$$C\left(\dfrac{5+1}{2},\ \dfrac{1+3}{2}\right)=(3,2)$$
+@G
+$$\therefore\ a+b=5$$`,
+g:fg({pts:{A:[5,1,"A(5, 1)"],C:[3,2,"C"],P:[1,3,"P"],B:[-1,4,"B(-1, 4)"]},hot:["C"],seg:[["A","B"]],off:{A:[8,18],C:[0,-10],P:[0,-10]}}),
+k:r`순서대로: 내분점 → 중점`,a:r`$5$`},
+28:{h:r`두 점 $P,Q$ 의 좌표를 각각 구하면?`,
+p:r`$A(-3),\ B(9)$
+$P$: $2:1$ 내분, $Q$: $1:3$ 내분
+구하는 것: $\overline{PQ}$`,
+d:r`① $\overline{AB}$ 의 길이 ② $P,Q$ ③ 차`,
+s:r`$\overline{AB}=12$
+$P$ 는 $3$칸 중 $2$칸: $-3+8=5$
+$Q$ 는 $4$칸 중 $1$칸: $-3+3=0$
+@G
+$$\therefore\ \overline{PQ}=5-0=5$$`,
+g:fg({axes:false,pts:{A:[-3,0,"A(-3)"],Q:[0,0,"Q(0)"],P:[5,0,"P(5)"],B:[9,0,"B(9)"]},seg:[["A","B"]],red:[["Q","P"]],off:{A:[0,22],Q:[0,22],P:[0,22],B:[0,22]},len:[["Q","P","5",0,-10]]}),
+k:r`비에 따라 **전체를 몇 칸**으로 나눌지 정한다`,a:r`② $5$`},
+29:{h:r`점 $P$ 와 중점 $M$ 의 좌표는?`,
+p:r`$A(-2,5),\ B(4,-1)$
+$P$: $1:2$ 내분점, $M$: 중점
+구하는 것: $\overline{PM}$`,
+d:r`① $P$ ② $M$ ③ 거리`,
+s:r`$x$좌표의 차 $6$, $y$좌표의 차 $-6$
+$P$ 는 $3$칸 중 $1$칸
+$$P(0,\,3)$$
+$$M(1,\,2)$$
+@G
+$$\therefore\ \overline{PM}=\sqrt{1^2+1^2}=\sqrt2$$`,
+g:fg({pts:{A:[-2,5,"A(-2, 5)"],P:[0,3,"P"],M:[1,2,"M"],B:[4,-1,"B(4, -1)"]},hot:["P","M"],seg:[["A","B"]],off:{P:[12,-6],M:[12,-6]}}),
+k:r`내분점과 중점을 **각각** 구한 뒤 거리`,a:r`② $\sqrt2$`},
+});
+const M8={v:"t",H:316,min:0,max:7,step:.25,start:1,stops:[5],draw(t){const P=plane(-4,6,-1.4,7.6,316),a=Math.hypot(2,t-1),b=Math.hypot(4,t-3),ok=t==5;
+const L=(x,y,c)=>'<path d="M'+P.X(0)+' '+P.Y(t)+'L'+P.X(x)+' '+P.Y(y)+'" stroke="'+c+'" stroke-width="3" fill="none"/>';
+const s=P.axes+L(-2,1,"var(--main)")+L(4,3,"#d9772b")+P.dot(-2,1,"var(--main)")+P.dot(4,3,"#d9772b")+P.dot(0,t,"#d0342c")+P.tx(-2,1,"A",-12,0)+P.tx(4,3,"B",12,0)+P.tx(0,t,"P",12,-8);
+const x="P(0, "+frac(t)+")<br>"+(ok?RED("AP = BP !"):"<b>AP ≒ "+a.toFixed(2)+" &nbsp; BP ≒ "+b.toFixed(2)+"</b>");return{svg:s,text:x}}};
+Object.assign(Q,{
+31:{h:r`$2:1$ 내분점의 좌표를 $a,b$ 로 써 볼까요?`,
+p:r`$A(a,-1),\ B(4,b)$
+$2:1$ 내분점이 $(2,3)$
+구하는 것: $a+b$`,
+d:r`① 내분점 좌표 ② $x,y$ 각각 비교`,
+s:r`내분점의 좌표는
+$$\left(\dfrac{2\times4+1\times a}{3},\ \dfrac{2\times b+1\times(-1)}{3}\right)$$
+$x$좌표끼리, $y$좌표끼리 비교해요.
+$$\dfrac{8+a}{3}=2$$
+$$a=-2$$
+$$\dfrac{2b-1}{3}=3$$
+$$b=5$$
+$$\therefore\ a+b=3$$`,
+k:r`좌표가 주어지면 $x$**끼리,** $y$**끼리**`,a:r`① $3$`},
+32:{h:r`내분점이 $y=x$ 위에 있으면 좌표는 어떤 관계일까요?`,
+p:r`$A(-5,-1),\ B(a,1)$
+$2:1$ 내분점이 직선 $y=x$ 위
+구하는 것: $a$`,
+d:r`① 내분점 ② $x$좌표 = $y$좌표`,
+s:r`$$\left(\dfrac{2a-5}{3},\ \dfrac{2-1}{3}\right)=\left(\dfrac{2a-5}{3},\ \dfrac13\right)$$
+$y=x$ 위의 점은 두 좌표가 같아요.
+$$\dfrac{2a-5}{3}=\dfrac13$$
+$$\therefore\ a=3$$
+@G`,
+g:fg({pts:{A:[-5,-1,"A(-5, -1)"],P:[1/3,1/3,"P"],B:[3,1,"B(3, 1)"]},hot:["P"],seg:[["A","B"]],lines:[[1,-1,0,"var(--sub)","y=x",.95]],off:{P:[-6,-10]}}),
+k:r`직선 위의 점 → 좌표를 **식에 대입**`,a:r`$3$`},
+33:{h:r`$m:1$ 내분점을 $m$ 으로 나타내서 어디에 대입할까요?`,
+p:r`$A(1,-2),\ B(3,4)$
+$m:1$ 내분점이 직선 $x+y-5=0$ 위
+구하는 것: 양수 $m$`,
+d:r`① 내분점 ② 직선에 대입`,
+s:r`내분점은
+$$\left(\dfrac{3m+1}{m+1},\ \dfrac{4m-2}{m+1}\right)$$
+$x+y=5$ 에 대입하면
+$$\dfrac{7m-1}{m+1}=5$$
+$$7m-1=5m+5$$
+$$\therefore\ m=3$$
+@G`,
+g:fg({pts:{A:[1,-2,"A(1, -2)"],P:[2.5,2.5,"P"],B:[3,4,"B(3, 4)"]},hot:["P"],seg:[["A","B"]],lines:[[1,1,-5,"var(--sub)","x+y=5",.85]],off:{P:[14,0]},len:[["A","P","③",-14,0],["P","B","①",-14,0]]}),
+k:r`내분점을 구해 **직선의 식에 대입**`,a:r`⑤ $3$`},
+34:{h:r`$y$축 위의 점은 $x$좌표가 얼마일까요?`,
+p:r`$A(-5,-1),\ B(2,8)$
+선분 $AB$ 가 $y$축에 의해 $m:n$ 으로 내분
+구하는 것: $mn$ ($m,n$ 은 서로소)`,
+d:r`① $x$좌표만 보기 ② 길이의 비`,
+s:r`$y$축 위의 점은 $x$좌표가 $0$
+$x$좌표만 보면 돼요.
+@G
+$-5$ 에서 $0$ 까지 $5$ 칸, $0$ 에서 $2$ 까지 $2$ 칸
+$$m:n=5:2$$
+$$\therefore\ mn=10$$`,
+g:fg({pts:{A:[-5,-1,"A(-5, -1)"],P:[0,45/7,""],B:[2,8,"B(2, 8)"]},hot:["P"],seg:[["A","B"]],dash:[["A",[-5,0]],["B",[2,0]]],text:[[[-2.5,0],"5",RD,0,18],[[1,0],"2",RD,0,18]]}),
+k:r`축으로 나누는 비 → **한 좌표만** 보면 된다`,a:r`$10$`},
+35:{h:r`제1사분면의 점은 $x,y$좌표의 부호가 어떨까요?`,
+p:r`$A(-3,5),\ B(6,-2)$
+$a:(1-a)$ 로 내분하는 점이 제1사분면
+구하는 것: $a$ 의 값의 범위`,
+d:r`① 비가 양수 ② 내분점 ③ $x>0,\ y>0$`,
+s:r`내분하는 비는 둘 다 양수여야 해요.
+$$0<a<1$$
+비의 합이 $a+(1-a)=1$ 이라 내분점은
+$$\left(-3+9a,\ 5-7a\right)$$
+@G
+$x>0$ 에서 $a>\dfrac13$
+$y>0$ 에서 $a<\dfrac57$
+$$\therefore\ \dfrac13<a<\dfrac57$$`,
+g:fg({pts:{A:[-3,5,"A(-3, 5)"],P:[0,8/3,""],R:[24/7,0,""],B:[6,-2,"B(6, -2)"]},hot:["P","R"],seg:[["A","B"]],red:[["P","R"]]}),
+c:r`$0<a<1$ 조건을 먼저 써야 해요.`,k:r`내분: 비는 양수
+사분면: $x,y$ 의 **부호**`,a:r`$\dfrac13<a<\dfrac57$`},
+36:{h:r`$x$축 위, $y$축 위라는 조건으로 $\dfrac mn$ 을 두 가지로 써 볼까요?`,
+p:r`$A(a,b),\ B(4,-4),\ C(-2,2)$
+$AB$ 의 $m:n$ 내분점은 $x$축 위
+$AC$ 의 $m:n$ 내분점은 $y$축 위
+$a,b$ 는 $10$ 이하의 자연수
+구하는 것: 삼각형 $ABC$ 의 개수`,
+d:r`① $y$좌표 $=0$ ② $x$좌표 $=0$ ③ $a,b$ 의 관계`,
+s:r`$AB$ 의 내분점은 $y$좌표가 $0$
+$$-4m+bn=0$$
+$$b=\dfrac{4m}{n}$$
+$AC$ 의 내분점은 $x$좌표가 $0$
+$$-2m+an=0$$
+$$a=\dfrac{2m}{n}$$
+따라서 $b=2a$
+$a,b$ 가 $10$ 이하의 자연수이므로
+$$(a,b)=(1,2),\,(2,4),\,(3,6),\,(4,8),\,(5,10)$$
+직선 $BC$ 는 $y=-x$ 라서 이 점들은 그 위에 없어요.
+$$\therefore\ 5\text{개}$$`,
+c:r`세 점이 **한 직선 위**면 삼각형이 안 돼요. 꼭 확인!`,k:r`같은 $m:n$ → $a,b$ 의 관계식 만들기`,a:r`⑤ $5$`},
+37:{h:r`무게중심의 좌표는 세 꼭짓점 좌표로 어떻게 구할까요?`,
+p:r`$A(-1,2),\ B(p,3),\ C(5,1)$
+무게중심 $(4,q)$
+구하는 것: $p+q$`,
+d:r`① $x$좌표의 평균 ② $y$좌표의 평균`,
+s:r`무게중심은 세 점의 **평균**
+$$\dfrac{-1+p+5}{3}=4$$
+$$p=8$$
+$$q=\dfrac{2+3+1}{3}=2$$
+$$\therefore\ p+q=10$$`,
+k:r`무게중심 = 좌표의 **평균**`,a:r`$10$`},
+38:{h:r`점 $C(a,b)$ 로 무게중심의 식을 세워 볼까요?`,
+p:r`$A(1,4),\ B(-2,1)$
+무게중심 $G(1,2)$
+$C(a,b)$
+구하는 것: $ab$`,
+d:r`① 평균 식 세우기 ② $a,b$`,
+s:r`$$\dfrac{1-2+a}{3}=1$$
+$$a=4$$
+$$\dfrac{4+1+b}{3}=2$$
+$$b=1$$
+@G
+$$\therefore\ ab=4$$`,
+g:fg({pts:{A:[1,4,"A(1, 4)"],B:[-2,1,"B(-2, 1)"],C:[4,1,"C(4, 1)"],G:[1,2,"G"]},hot:["G"],off:{G:[0,-10]},seg:[["A","B"],["B","C"],["C","A"]]}),
+k:r`세 좌표의 합 = 무게중심 좌표의 **3배**`,a:r`④ $4$`},
+39:{h:r`무게중심에서 $x_1+x_2$ 의 값을 알 수 있을까요?`,
+p:r`$O(0,0),\ A(x_1,y_1),\ B(x_2,y_2)$
+무게중심 $(6,4)$
+구하는 것: 선분 $AB$ 의 중점`,
+d:r`① 합 구하기 ② 반으로 나누기`,
+s:r`$$\dfrac{x_1+x_2}{3}=6$$
+$$x_1+x_2=18$$
+$$\dfrac{y_1+y_2}{3}=4$$
+$$y_1+y_2=12$$
+중점은 합의 절반
+$$\therefore\ (9,\,6)$$
+**다른 풀이**
+$G$ 는 $O$ 에서 중점 $M$ 까지의 $2:1$ 지점이므로 $M=\dfrac32 G=(9,6)$`,
+k:r`각각 말고 **합**만 구하면 충분`,a:r`③ $(9,6)$`},
+40:{h:r`직선 $y=x$ 위의 점 $(2,c)$ 에서 $c$ 는 얼마일까요?`,
+p:r`$O(0,0),\ A(a,4),\ B(5,b)$
+무게중심 $(2,c)$ 는 직선 $y=x$ 위
+구하는 것: $a+b+c$`,
+d:r`① $c$ ② $a,b$`,
+s:r`$(2,c)$ 가 $y=x$ 위에 있으므로 $c=2$
+$$\dfrac{a+5}{3}=2$$
+$$a=1$$
+$$\dfrac{4+b}{3}=2$$
+$$b=2$$
+$$\therefore\ a+b+c=5$$`,
+k:r`직선 조건부터 쓰면 문자가 하나 줄어요.`,a:r`① $5$`},
+41:{h:r`무게중심은 중선 $CM$ 을 몇 대 몇으로 나눌까요?`,
+p:r`무게중심 $G(4,2)$
+변 $AB$ 의 중점 $M(2,5)$
+구하는 것: 점 $C$`,
+d:r`① $\overline{CG}:\overline{GM}=2:1$ ② 거꾸로 찾기`,
+s:r`$C,\ G,\ M$ 은 한 직선 위에 있고
+$$\overline{CG}:\overline{GM}=2:1$$
+@G
+$M$ 에서 $G$ 까지 $x$는 $+2$, $y$는 $-3$
+$C$ 는 $G$ 에서 그 **두 배**를 더 가요.
+$$C(4+4,\ 2-6)$$
+$$\therefore\ C(8,-4)$$`,
+g:fg({pts:{M:[2,5,"M(2, 5)"],G:[4,2,"G(4, 2)"],C:[8,-4,"C(8, -4)"]},hot:["G"],seg:[["M","C"]],len:[["M","G","①",14,0],["G","C","②",14,0]]}),
+k:r`$C=G+2(G-M)$
+그림으로 칸을 세면 쉬워요.`,a:r`$(8,-4)$`},
+42:{h:r`세 변을 같은 비로 내분한 삼각형의 무게중심은 어디일까요?`,
+p:r`$A(4,10),\ B(-2,1),\ C(7,-5)$
+$AB,BC,CA$ 를 $2:1$ 로 내분한 점 $D,E,F$
+구하는 것: 삼각형 $DEF$ 의 무게중심`,
+d:r`① 성질 이용 ② 삼각형 $ABC$ 의 무게중심`,
+s:r`세 변을 **같은 비**로 내분한 점으로 만든 삼각형의 무게중심은
+원래 삼각형의 무게중심과 **같아요.**
+@G
+$$\left(\dfrac{4-2+7}{3},\ \dfrac{10+1-5}{3}\right)=(3,2)$$
+**다른 풀이**
+$D(0,4),\ E(4,-3),\ F(5,5)$ 를 구해 평균을 내도 $(3,2)$`,
+g:fg({pts:{A:[4,10,"A"],B:[-2,1,"B"],C:[7,-5,"C"],D:[0,4,"D"],E:[4,-3,"E"],F:[5,5,"F"]},seg:[["A","B"],["B","C"],["C","A"]],red:[["D","E"],["E","F"],["F","D"]]}),
+k:r`같은 비 내분 삼각형: **무게중심 일치**`,a:r`③ $(3,2)$`},
+43:{h:r`평행사변형의 두 대각선은 어떤 성질이 있을까요?`,
+p:r`평행사변형 $ABCD$
+$A(5,a),\ B(b,3),\ C(1,5),\ D(1,2)$
+구하는 것: $a+b$`,
+d:r`① $AC$ 의 중점 = $BD$ 의 중점`,
+s:r`두 대각선의 **중점이 일치**해요.
+@G
+중점은 $2$ 로 나누니까 **합끼리** 비교하면 돼요.
+$$5+1=b+1$$
+$$b=5$$
+$$a+5=3+2$$
+$$a=0$$
+$$\therefore\ a+b=5$$`,
+g:fg({pts:{A:[5,0,"A(5, a)"],B:[5,3,"B(b, 3)"],C:[1,5,"C(1, 5)"],D:[1,2,"D(1, 2)"]},seg:[["A","B"],["B","C"],["C","D"],["D","A"]],dash:[["A","C"],["B","D"]]}),
+k:r`평행사변형: $x_A+x_C=x_B+x_D$`,a:r`$5$`},
+44:{h:r`두 대각선의 교점은 각 대각선의 어떤 점일까요?`,
+p:r`평행사변형 $ABCD$
+$A(2,4),\ B(-2,-4)$
+대각선의 교점 $M(8,2)$
+구하는 것: 점 $C,D$`,
+d:r`① $M$ 은 $AC$ 의 중점 ② $M$ 은 $BD$ 의 중점`,
+s:r`교점 $M$ 은 두 대각선의 **중점**
+@G
+$A$ 에서 $M$ 까지 $(+6,-2)$ 만큼 가요.
+같은 만큼 더 가면
+$$C(14,\,0)$$
+$B$ 에서 $M$ 까지 $(+10,+6)$
+$$D(18,\,8)$$`,
+g:fg({pts:{A:[2,4,"A"],B:[-2,-4,"B"],C:[14,0,"C"],D:[18,8,"D"],M:[8,2,"M(8, 2)"]},hot:["M"],seg:[["A","B"],["B","C"],["C","D"],["D","A"]],dash:[["A","C"],["B","D"]],off:{M:[0,-12]}}),
+k:r`중점의 반대편 점 = **같은 만큼 한 번 더**`,a:r`$C(14,0),\ D(18,8)$`},
+45:{h:r`마름모는 두 대각선의 중점이 같고, 또 무엇이 같을까요?`,
+p:r`마름모 $ABCD$
+$A(a,1),\ B(2,4),\ C(5,1),\ D(b,-2)$
+구하는 것: $a+b$`,
+d:r`① 중점 일치 ② $\overline{AB}=\overline{BC}$`,
+s:r`대각선의 중점이 같으므로
+$$a+5=2+b$$
+이웃한 두 변의 길이가 같으므로
+$$(a-2)^2+9=18$$
+$$a-2=\pm3$$
+$a=5$ 이면 $A$ 와 $C$ 가 겹치므로
+$$a=-1$$
+$$b=2$$
+@G
+$$\therefore\ a+b=1$$`,
+g:fg({pts:{A:[-1,1,"A(-1, 1)"],B:[2,4,"B(2, 4)"],C:[5,1,"C(5, 1)"],D:[2,-2,"D(2, -2)"]},seg:[["A","B"],["B","C"],["C","D"],["D","A"]],dash:[["A","C"],["B","D"]],eq:[["A","B"],["B","C"],["C","D"],["D","A"]]}),
+c:r`$a=5$ 는 점 $C$ 와 겹쳐서 사각형이 안 돼요.`,k:r`마름모 = 중점 일치 + **이웃변의 길이 같음**`,a:r`① $1$`},
+46:{h:r`무게중심으로 먼저 구할 수 있는 점은?`,
+p:r`평행사변형 $ABCD$
+$A(-3,0),\ B(4,2)$
+삼각형 $ABC$ 의 무게중심 $(2,2)$
+$D(\alpha,\beta)$
+구하는 것: $\alpha\beta$`,
+d:r`① 점 $C$ ② 중점 일치로 $D$`,
+s:r`$C(x,y)$ 라 하면
+$$\dfrac{-3+4+x}{3}=2$$
+$$x=5$$
+$$\dfrac{0+2+y}{3}=2$$
+$$y=4$$
+$AC$ 와 $BD$ 의 중점이 같으므로
+$$-3+5=4+\alpha$$
+$$0+4=2+\beta$$
+$\alpha=-2,~~\beta=2$
+@G
+$$\therefore\ \alpha\beta=-4$$`,
+g:fg({pts:{A:[-3,0,"A(-3, 0)"],B:[4,2,"B(4, 2)"],C:[5,4,"C"],D:[-2,2,"D"]},seg:[["A","B"],["B","C"],["C","D"],["D","A"]],dash:[["A","C"],["B","D"]]}),
+k:r`꼭짓점 순서 $A\to B\to C\to D$
+마주 보는 것은 $A,C$ 와 $B,D$`,a:r`② $-4$`},
+47:{h:r`(1) 평행사변형, (2) 마름모의 조건은 각각 무엇일까요?`,
+p:r`(1) 평행사변형 $ABCD$
+$A(1,a),\ B(b,0),\ C(3,-2),\ D(5,4)$
+(2) 마름모 $ABCD$
+$A(1,1),\ B(4,5),\ C(a,5),\ D(b,1)$
+구하는 것: 각각 $a+b$`,
+d:r`① (1) 중점 일치 ② (2) 변의 길이와 중점`,
+s:r`**(1)** 대각선의 중점이 일치
+$$1+3=b+5$$
+$$a+(-2)=0+4$$
+$b=-1,~~a=6$
+$$\therefore\ a+b=5$$
+**(2)** $\overline{AB}=\sqrt{3^2+4^2}=5$
+마름모이므로 $\overline{AD}=5$
+$$|b-1|=5$$
+$b$ 는 양수이므로 $b=6$
+중점이 일치하므로
+$$1+a=4+6$$
+$$a=9$$
+$$\therefore\ a+b=15$$
+@G`,
+g:fg({pts:{A:[1,1,"A(1, 1)"],B:[4,5,"B(4, 5)"],C:[9,5,"C(9, 5)"],D:[6,1,"D(6, 1)"]},seg:[["A","B"],["B","C"],["C","D"],["D","A"]],eq:[["A","B"],["B","C"],["C","D"],["D","A"]]}),
+k:r`평행사변형: 중점
+마름모: 중점 + 변의 길이`,a:r`(1) $5$ (2) $15$`},
+});
+Object.assign(Q,{
+49:{h:r`기울기와 한 점을 알 때 직선의 식은?`,
+p:r`점 $(2,-1)$ 을 지남
+기울기 $3$
+$y=ax+b$
+구하는 것: $a+b$`,
+d:r`① 직선의 식 ② $a,b$ 비교`,
+s:r`기울기 $m$, 점 $(x_1,y_1)$ 이면 $y-y_1=m(x-x_1)$
+$$y+1=3(x-2)$$
+$$y=3x-7$$
+@G
+$a=3,~~b=-7$
+$$\therefore\ a+b=-4$$`,
+g:fg({pts:{A:[2,-1,"(2, -1)"]},lines:[[3,-1,-7]],off:{A:[-30,-4]}}),
+k:r`$y-y_1=m(x-x_1)$`,a:r`$-4$`},
+50:{h:r`두 직선의 식을 각각 세우면?`,
+p:r`(가) 점 $(1,-1)$, 기울기 $3$
+(나) 두 점 $(4,2),\ (3,5)$
+교점 $(a,b)$
+구하는 것: $a\times b$`,
+d:r`① (가)의 식 ② (나)의 식 ③ 연립`,
+s:r`(가) $y+1=3(x-1)$
+$$y=3x-4$$
+(나) 기울기는 $\dfrac{5-2}{3-4}=-3$
+$$y=-3x+14$$
+@G
+교점은 두 식을 같게 놓아요.
+$$3x-4=-3x+14$$
+$x=3,~~y=5$
+$$\therefore\ ab=15$$`,
+g:fg({pts:{P:[3,5,"(3, 5)"],A:[1,-1,"(1, -1)"],B:[4,2,"(4, 2)"]},hot:["P"],lines:[[3,-1,-4,C1],[-3,-1,14,C2]],off:{P:[30,4]}}),
+k:r`교점 = 두 식의 **연립방정식의 해**`,a:r`① $15$`},
+51:{h:r`두 점으로 기울기를 먼저 구하면?`,
+p:r`두 점 $(-1,4),\ (3,-4)$
+$y=ax+b$
+구하는 것: $2a+b$`,
+d:r`① 기울기 ② 직선의 식`,
+s:r`$$a=\dfrac{-4-4}{3-(-1)}=-2$$
+$$y-4=-2(x+1)$$
+$$y=-2x+2$$
+@G
+$$\therefore\ 2a+b=-2$$`,
+g:fg({pts:{A:[-1,4,"(-1, 4)"],B:[3,-4,"(3, -4)"]},lines:[[2,1,-2]]}),
+k:r`기울기 = $\dfrac{y\text{의 증가량}}{x\text{의 증가량}}$`,a:r`② $-2$`},
+52:{h:r`제3사분면을 지나지 않으려면 두 절편의 부호는?`,
+p:r`직선 $\dfrac xa+\dfrac yb=1$
+제3사분면을 지나지 않음
+두 축과의 넓이 $10$
+구하는 것: $ab$`,
+d:r`① 절편의 부호 ② 넓이`,
+s:r`$x$절편은 $a$, $y$절편은 $b$
+제3사분면을 지나지 않으므로
+$$a>0,\ b>0$$
+@G
+$$\dfrac12ab=10$$
+$$\therefore\ ab=20$$`,
+g:fg({pts:{A:[5,0,"(a, 0)"],B:[0,4,"(0, b)"],O:[0,0,""]},poly:[[["O","A","B"],OR]],lines:[[4,5,-20]]}),
+k:r`$\dfrac xa+\dfrac yb=1$: $x$절편 $a$, $y$절편 $b$`,a:r`⑤ $20$`},
+53:{h:r`절편 두 개를 알 때 가장 빠른 식은?`,
+p:r`$x$절편 $3$, $y$절편 $-6$
+점 $(a,4)$ 를 지남
+구하는 것: $a$`,
+d:r`① 절편형 ② 대입`,
+s:r`$$\dfrac x3+\dfrac{y}{-6}=1$$
+$(a,4)$ 를 대입하면
+$$\dfrac a3-\dfrac46=1$$
+$$\therefore\ a=5$$
+@G`,
+g:fg({pts:{A:[3,0,"(3, 0)"],B:[0,-6,"(0, -6)"],P:[5,4,"(5, 4)"]},hot:["P"],lines:[[2,-1,-6]]}),
+k:r`절편 2개 → **절편형**`,a:r`$5$`},
+54:{h:r`$y$절편을 $t$ 라 하면 $x$절편은?`,
+p:r`점 $(2,3)$ 을 지남
+$x$절편 = $y$절편의 $2$ 배
+원점을 지나지 않음
+점 $(k,-1)$ 을 지남
+구하는 것: $k$`,
+d:r`① 절편형 ② $(2,3)$ 대입 ③ $(k,-1)$ 대입`,
+s:r`$y$절편을 $t$ 라 하면 $x$절편은 $2t$
+$$\dfrac{x}{2t}+\dfrac yt=1$$
+$$x+2y=2t$$
+$(2,3)$ 을 대입하면 $2t=8$
+$$x+2y=8$$
+$(k,-1)$ 을 대입하면
+$$\therefore\ k=10$$
+@G`,
+g:fg({pts:{P:[2,3,"(2, 3)"],A:[8,0,"(8, 0)"],B:[0,4,"(0, 4)"],Q:[10,-1,"(10, -1)"]},hot:["Q"],lines:[[1,2,-8]]}),
+c:r`원점을 지나면 두 절편이 모두 $0$ 이에요.
+문제에서 이 경우는 제외했어요.`,k:r`절편의 **배수 조건**은 문자 하나로`,a:r`③ $10$`},
+55:{h:r`세 점이 한 직선 위에 있으면 무엇이 같을까요?`,
+p:r`$A(1,2),\ B(3,6),\ C(5,a)$ 가 한 직선 위
+구하는 것: $a$`,
+d:r`① 기울기 $AB$ ② 기울기 $BC$`,
+s:r`한 직선 위의 세 점은 **기울기가 같아요.**
+$$\dfrac{6-2}{3-1}=\dfrac{a-6}{5-3}$$
+$$2=\dfrac{a-6}{2}$$
+$$\therefore\ a=10$$
+@G`,
+g:fg({pts:{A:[1,2,"A(1, 2)"],B:[3,6,"B(3, 6)"],C:[5,10,"C(5, 10)"]},lines:[[2,-1,0]],off:{A:[30,6],B:[30,6],C:[-32,4]}}),
+k:r`세 점이 한 직선 ⇔ **기울기가 같다**`,a:r`⑤ $10$`},
+56:{h:r`어느 두 점으로 직선을 먼저 구할 수 있을까요?`,
+p:r`$A(2,3),\ B(-1,k),\ C(5,9)$ 가 한 직선 위
+구하는 것: 이 직선과 두 축으로 둘러싸인 넓이`,
+d:r`① 직선 $AC$ ② $x,y$절편 ③ 넓이`,
+s:r`$A,C$ 로 직선을 구해요.
+$$\dfrac{9-3}{5-2}=2$$
+$$y=2x-1$$
+@G
+$x$절편 $\dfrac12$, $y$절편 $-1$
+길이는 **양수**로 계산해요.
+$$\therefore\ \dfrac12\times\dfrac12\times1=\dfrac14$$`,
+g:fg({pts:{O:[0,0,""],P:[.5,0,"1/2"],R:[0,-1,"-1"]},poly:[[["O","P","R"],OR]],lines:[[2,-1,-1,null,"y=2x-1",.8]],view:[[-1,-2],[2,2]],off:{P:[6,-9],R:[-14,4]}}),
+k:r`넓이에서 절편은 **절댓값**`,a:r`② $\dfrac14$`},
+});
+const M80=RL({pt:[-1,4],view:[-5,5,-1.5,7.5],min:-2,max:2,step:.25,start:-2,stops:[0,1],pts:[[-1,4,"P(-1, 4)",-30,-6],[2,0,"Q(2, 0)",0,20]],info:m=>["m이 바뀌어도 P를 지나요",true]});
+Object.assign(Q,{
+57:{h:r`좌표를 모두 아는 두 점은 어느 것일까요?`,
+p:r`$A(1,1),\ B(3,a),\ C(-1,-5)$ 가 한 직선 위
+이 직선이 점 $(k,10)$ 을 지남
+구하는 것: $k$`,
+d:r`① 직선 $AC$ ② $(k,10)$ 대입`,
+s:r`$A,C$ 로 직선을 구해요.
+$$\dfrac{1-(-5)}{1-(-1)}=3$$
+$$y=3x-2$$
+$(k,10)$ 을 대입하면
+$$10=3k-2$$
+$$\therefore\ k=4$$
+@G`,
+g:fg({pts:{A:[1,1,"A(1, 1)"],B:[3,7,"B(3, a)"],C:[-1,-5,"C(-1, -5)"],P:[4,10,"(k, 10)"]},hot:["P"],lines:[[3,-1,-2]],off:{A:[28,6],B:[-28,0],C:[34,4],P:[-28,4]}}),
+k:r`**아는 두 점**으로 직선부터`,a:r`① $4$`},
+58:{h:r`"삼각형을 이루지 않는다"는 세 점이 어떻게 있다는 뜻일까요?`,
+p:r`$A(-2k-1,5),\ B(1,k+3),\ C(-3,k-1)$
+삼각형을 이루지 않음
+구하는 것: $k$`,
+d:r`① 세 점이 한 직선 위 ② 기울기 비교`,
+s:r`삼각형이 안 되려면 세 점이 **한 직선 위**에 있어야 해요.
+$k$ 가 지워지는 $BC$ 부터 구해요.
+$$\dfrac{(k+3)-(k-1)}{1-(-3)}=1$$
+직선 $AB$ 의 기울기도 $1$
+$$\dfrac{(k+3)-5}{1-(-2k-1)}=1$$
+$$k-2=2k+2$$
+$$\therefore\ k=-4$$
+@G`,
+g:fg({pts:{A:[7,5,"A(7, 5)"],B:[1,-1,"B(1, -1)"],C:[-3,-5,"C(-3, -5)"]},lines:[[1,-1,-2]],off:{A:[-30,0],B:[30,6],C:[34,4]}}),
+k:r`삼각형 X ⇔ 세 점이 **한 직선**`,a:r`⑤ $-4$`},
+59:{h:r`점 $C$ 는 어떤 두 직선의 교점일까요?`,
+p:r`$A(2,-1),\ B(-1,5),\ C(a,b)$ 가 한 직선 위
+$C$ 는 직선 $y=x+4$ 위
+구하는 것: $a+b$`,
+d:r`① 직선 $AB$ ② $y=x+4$ 와 교점`,
+s:r`직선 $AB$ 의 기울기
+$$\dfrac{5-(-1)}{-1-2}=-2$$
+$$y=-2x+3$$
+$C$ 는 $y=x+4$ 와의 **교점**
+$$-2x+3=x+4$$
+$$x=-\dfrac13,~~y=\dfrac{11}{3}$$
+@G
+$$\therefore\ a+b=\dfrac{10}{3}$$`,
+g:fg({pts:{A:[2,-1,"A(2, -1)"],B:[-1,5,"B(-1, 5)"],C:[-1/3,11/3,"C"]},hot:["C"],lines:[[2,1,-3,C1],[1,-1,4,C2,"y=x+4",.9]],off:{A:[30,0],B:[30,0],C:[18,4]}}),
+k:r`두 조건을 모두 만족 → **교점**`,a:r`⑤ $\dfrac{10}{3}$`},
+60:{h:r`직선 $AB$ 와 직선 $AC$ 의 기울기를 $a$ 로 쓰면?`,
+p:r`$A(-1,-1),\ B(1,a),\ C(-a,-5)$ 가 직선 $l$ 위
+$a>0$
+구하는 것: 직선 $l$ 의 방정식`,
+d:r`① 기울기 같음 ② $a$ ③ 직선`,
+s:r`$$(AB\text{의 기울기})=\dfrac{a+1}{2}$$
+$$(AC\text{의 기울기})=\dfrac{-4}{1-a}=\dfrac{4}{a-1}$$
+두 기울기가 같으므로
+$$(a+1)(a-1)=8$$
+$$a^2=9$$
+$a>0$ 이므로 $a=3$
+기울기는 $2$
+$$\therefore\ y=2x+1$$
+@G`,
+g:fg({pts:{A:[-1,-1,"A(-1, -1)"],B:[1,3,"B(1, 3)"],C:[-3,-5,"C(-3, -5)"]},lines:[[2,-1,1,null,"l"]],off:{A:[32,6],B:[-28,0],C:[34,4]}}),
+k:r`기울기 식을 세워 **같다**고 놓기`,a:r`$y=2x+1$`},
+61:{h:r`직사각형의 넓이를 이등분하는 직선은 어디를 지날까요?`,
+p:r`직사각형 $ABCD$
+$x$는 $1$ 에서 $5$, $y$는 $1$ 에서 $4$
+원점을 지나고 넓이를 이등분
+구하는 것: 직선의 기울기`,
+d:r`① 중심 ② 원점과 중심의 기울기`,
+s:r`넓이를 이등분하는 직선은 **대각선의 교점**을 지나요.
+$$M\left(\dfrac{1+5}{2},\ \dfrac{1+4}{2}\right)=\left(3,\ \dfrac52\right)$$
+@G
+원점과 $M$ 을 지나는 직선의 기울기
+$$\therefore\ \dfrac{\frac52}{3}=\dfrac56$$`,
+g:fg({pts:{A:[1,4,"A"],B:[1,1,"B"],C:[5,1,"C"],D:[5,4,"D"],M:[3,2.5,"M"]},hot:["M"],poly:[[["A","B","C","D"],OR]],seg:[["A","B"],["B","C"],["C","D"],["D","A"]],dash:[["A","C"],["B","D"]],lines:[[5,-6,0]],off:{M:[0,-12]}}),
+k:r`넓이 이등분 → **중심을 지난다**`,a:r`$\dfrac56$`},
+62:{h:r`원점을 지나며 삼각형의 넓이를 이등분하려면 어디를 지나야 할까요?`,
+p:r`직선 $\dfrac x3+\dfrac y6=1$ 과 두 축의 교점 $A,B$
+삼각형 $AOB$ 의 넓이 $S$
+직선 $y=mx$ 가 넓이를 이등분
+구하는 것: $Sm$`,
+d:r`① $S$ ② $\overline{AB}$ 의 중점 ③ $m$`,
+s:r`$A(3,0),\ B(0,6)$
+$$S=\dfrac12\times3\times6=9$$
+꼭짓점 $O$ 를 지나며 이등분 → 대변 $\overline{AB}$ 의 **중점**
+@G
+$$M\left(\dfrac32,\ 3\right)$$
+$$m=2$$
+$$\therefore\ Sm=18$$`,
+g:fg({pts:{O:[0,0,""],A:[3,0,"A(3, 0)"],B:[0,6,"B(0, 6)"],M:[1.5,3,"M"]},hot:["M"],poly:[[["O","A","M"],OR],[["O","M","B"],C1]],seg:[["A","B"]],red:[["O","M"]],eq:[["A","M"],["M","B"]],off:{M:[14,0]}}),
+k:r`삼각형: 꼭짓점과 **대변의 중점**`,a:r`$18$`},
+64:{h:r`점 $C$ 를 지나며 넓이를 이등분하는 직선은 어디를 지날까요?`,
+p:r`$A(-1,3),\ B(3,-1),\ C(4,7)$
+$C$ 를 지나고 넓이 이등분: $y=ax+b$
+구하는 것: $ab$`,
+d:r`① $\overline{AB}$ 의 중점 ② $C$ 와 이은 직선`,
+s:r`높이가 같은 두 삼각형이 되도록 **밑변** $AB$ **의 중점**을 지나요.
+@G
+$$M(1,\,1)$$
+$$\dfrac{7-1}{4-1}=2$$
+$$y=2x-1$$
+$$\therefore\ ab=-2$$`,
+g:fg({pts:{A:[-1,3,"A(-1, 3)"],B:[3,-1,"B(3, -1)"],C:[4,7,"C(4, 7)"],M:[1,1,"M"]},hot:["M"],poly:[[["A","M","C"],C1],[["M","B","C"],OR]],seg:[["A","B"],["B","C"],["C","A"]],red:[["C","M"]],eq:[["A","M"],["M","B"]],off:{M:[-12,12]}}),
+k:r`삼각형 넓이 이등분 = **중선**`,a:r`② $-2$`},
+66:{h:r`평행사변형의 넓이를 이등분하는 직선은 어떤 점을 지날까요?`,
+p:r`$A(-1,0),\ B(5,0),\ C(7,4),\ D(1,4)$
+직선 $y=mx+3$ 이 넓이를 이등분
+구하는 것: $m$`,
+d:r`① 대각선의 교점 ② 대입`,
+s:r`대각선의 교점은 $\overline{AC}$ 의 중점
+$$M(3,\,2)$$
+@G
+$y=mx+3$ 에 대입하면
+$$2=3m+3$$
+$$\therefore\ m=-\dfrac13$$`,
+g:fg({pts:{A:[-1,0,"A"],B:[5,0,"B"],C:[7,4,"C"],D:[1,4,"D"],M:[3,2,"M(3, 2)"]},hot:["M"],seg:[["A","B"],["B","C"],["C","D"],["D","A"]],dash:[["A","C"],["B","D"]],lines:[[1,3,-9]],off:{M:[0,-14]}}),
+k:r`평행사변형도 **중심**을 지나면 이등분`,a:r`$-\dfrac13$`},
+67:{h:r`평행한 두 직선은 무엇이 같을까요?`,
+p:r`점 $(2,1)$ 을 지남
+직선 $y=-3x+4$ 에 평행
+$y=ax+b$
+구하는 것: $a+b$`,
+d:r`① 기울기 ② 직선의 식`,
+s:r`평행하면 **기울기가 같아요.**
+$$y-1=-3(x-2)$$
+$$y=-3x+7$$
+$$\therefore\ a+b=4$$
+@G`,
+g:fg({pts:{P:[2,1,"(2, 1)"]},lines:[[3,1,-4,"var(--sub)","y=-3x+4",.15],[3,1,-7]],view:[[-1,-2],[4,8]]}),
+k:r`평행 → 기울기 같고 $y$**절편은 다름**`,a:r`④ $4$`},
+68:{h:r`평행일 때와 수직일 때 기울기의 관계는?`,
+p:r`$y=2x-1,\ kx-y+3=0$
+평행할 때 $k=a$
+수직일 때 $k=b$
+구하는 것: $a+2b$`,
+d:r`① 기울기 $k$ ② 평행 ③ 수직`,
+s:r`$kx-y+3=0$ 은 $y=kx+3$
+평행: 기울기가 같아요.
+$$a=2$$
+수직: 기울기의 곱이 $-1$
+$$2b=-1$$
+$$b=-\dfrac12$$
+$$\therefore\ a+2b=1$$`,
+k:r`평행 $m=m'$
+수직 $mm'=-1$`,a:r`① $1$`},
+69:{h:r`수직인 직선의 기울기는 어떻게 구할까요?`,
+p:r`점 $(2,-1)$ 을 지남
+직선 $x+2y-4=0$ 에 수직
+구하는 것: 직선의 방정식`,
+d:r`① 주어진 기울기 ② 수직인 기울기 ③ 식`,
+s:r`$x+2y-4=0$ 의 기울기는 $-\dfrac12$
+수직인 기울기는 $2$
+$$y+1=2(x-2)$$
+$$\therefore\ 2x-y-5=0$$
+@G`,
+g:fg({pts:{P:[2,-1,"(2, -1)"]},lines:[[1,2,-4,"var(--sub)"],[2,-1,-5]],view:[[-1,-4],[5,4]]}),
+k:r`수직 기울기: **뒤집고 부호 바꾸기**`,a:r`② $2x-y-5=0$`},
+70:{h:r`직선 $l$ 의 기울기와 지나는 점은?`,
+p:r`직선 $x-2y+3=0$ 에 수직
+점 $(1,2)$ 를 지나는 직선 $l$
+$l$ 과 두 축의 교점 $A,B$
+구하는 것: 삼각형 $OAB$ 의 넓이`,
+d:r`① 기울기 ② 직선 $l$ ③ 절편 ④ 넓이`,
+s:r`$x-2y+3=0$ 의 기울기는 $\dfrac12$
+$l$ 의 기울기는 $-2$
+$$y-2=-2(x-1)$$
+$$y=-2x+4$$
+@G
+$A(2,0),\ B(0,4)$
+$$\therefore\ \dfrac12\times2\times4=4$$`,
+g:fg({pts:{O:[0,0,""],A:[2,0,"A(2, 0)"],B:[0,4,"B(0, 4)"],P:[1,2,"(1, 2)"]},poly:[[["O","A","B"],OR]],lines:[[2,1,-4,null,"l",.92],[1,-2,3,"var(--sub)"]],off:{P:[20,-6]}}),
+k:r`넓이는 **절편 두 개**면 끝`,a:r`$4$`},
+71:{h:r`수직 조건으로 먼저 구할 수 있는 문자는?`,
+p:r`$y=ax+1$ 은 $y=\dfrac12x+3$ 에 수직
+$y=ax+1$ 은 $y=(b+1)x-2$ 에 평행
+구하는 것: $a+b$`,
+d:r`① 수직 → $a$ ② 평행 → $b$`,
+s:r`수직이므로
+$$\dfrac12a=-1$$
+$$a=-2$$
+평행이므로
+$$b+1=-2$$
+$$b=-3$$
+$$\therefore\ a+b=-5$$`,
+k:r`하나씩: 수직 → 평행`,a:r`② $-5$`},
+72:{h:r`평행과 일치는 무엇이 다를까요?`,
+p:r`$x+ay+1=0,\ ax+4y+2=0$ 이 평행
+구하는 것: $a$`,
+d:r`① 계수의 비 ② 일치하는 값 버리기`,
+s:r`평행 조건은
+$$\dfrac1a=\dfrac a4\ne\dfrac12$$
+$\dfrac1a=\dfrac a4$ 에서 $a^2=4$
+$a=2$ 이면 세 비가 모두 $\dfrac12$ 이라 **일치**
+$$\therefore\ a=-2$$`,
+c:r`$a=2$ 는 두 직선이 **겹쳐요.**
+평행 문제에서는 상수항의 비까지 꼭 확인!`,k:r`평행: $\dfrac{a}{a'}=\dfrac{b}{b'}\ne\dfrac{c}{c'}$`,a:r`② $-2$`},
+73:{h:r`수직이등분선이 지나는 점과 기울기는?`,
+p:r`$A(-1,1),\ B(3,3)$
+구하는 것: 선분 $AB$ 의 수직이등분선과 그 과정`,
+d:r`① 중점 ② 수직인 기울기 ③ 식`,
+s:r`① $\overline{AB}$ 의 중점
+$$M(1,\,2)$$
+② 직선 $AB$ 의 기울기는 $\dfrac12$
+수직이등분선의 기울기는 $-2$
+③
+$$y-2=-2(x-1)$$
+$$\therefore\ y=-2x+4$$
+@G
+**다른 풀이**
+수직이등분선 위의 점 $P(x,y)$ 는 $\overline{PA}^2=\overline{PB}^2$`,
+g:fg({pts:{A:[-1,1,"A(-1, 1)"],B:[3,3,"B(3, 3)"],M:[1,2,"M"]},hot:["M"],seg:[["A","B"]],eq:[["A","M"],["M","B"]],lines:[[2,1,-4]],right:[["B","M",[0,4]]],off:{M:[-14,-4]}}),
+k:r`수직이등분선 = **중점 + 수직**`,a:r`$y=-2x+4$`},
+74:{h:r`$A,B$ 의 좌표부터 구해 볼까요?`,
+p:r`$2x-y+8=0$ 과 $x,y$축의 교점 $A,B$
+$AB$ 의 수직이등분선이 $\left(a,\dfrac32\right)$ 를 지남
+구하는 것: $a$`,
+d:r`① $A,B$ ② 수직이등분선 ③ 대입`,
+s:r`$A(-4,0),\ B(0,8)$
+중점은 $(-2,4)$
+직선 $AB$ 의 기울기 $2$, 수직인 기울기 $-\dfrac12$
+$$y-4=-\dfrac12(x+2)$$
+$$y=-\dfrac12x+3$$
+$y=\dfrac32$ 를 대입하면
+$$\therefore\ a=3$$
+@G`,
+g:fg({pts:{A:[-4,0,"A(-4, 0)"],B:[0,8,"B(0, 8)"],M:[-2,4,"M"],P:[3,1.5,"(a, 3/2)"]},hot:["P"],seg:[["A","B"]],eq:[["A","M"],["M","B"]],lines:[[1,2,-6]],right:[["B","M","P"]],off:{M:[-14,0]}}),
+k:r`절편 → 중점 → 수직`,a:r`① $3$`},
+75:{h:r`직선 $AB$ 의 기울기는 얼마여야 할까요?`,
+p:r`$A(1,3),\ B(5,a)$
+수직이등분선 $y=-2x+b$
+구하는 것: $a+b$`,
+d:r`① 수직 → $a$ ② 중점 대입 → $b$`,
+s:r`직선 $AB$ 는 $y=-2x+b$ 에 수직이므로 기울기가 $\dfrac12$
+$$\dfrac{a-3}{4}=\dfrac12$$
+$$a=5$$
+중점 $(3,4)$ 를 지나므로
+$$4=-6+b$$
+$$b=10$$
+$$\therefore\ a+b=15$$
+@G`,
+g:fg({pts:{A:[1,3,"A(1, 3)"],B:[5,5,"B(5, 5)"],M:[3,4,"M(3, 4)"]},hot:["M"],seg:[["A","B"]],eq:[["A","M"],["M","B"]],lines:[[2,1,-10]],off:{M:[34,-6]}}),
+k:r`수직 조건과 **중점 대입** 두 번`,a:r`④ $15$`},
+77:{h:r`수직이등분선의 식을 구하면 $P,Q$ 는?`,
+p:r`$A(2,1),\ B(6,5)$
+$AB$ 의 수직이등분선과 두 축의 교점 $P,Q$
+구하는 것: 삼각형 $OPQ$ 의 넓이`,
+d:r`① 중점 ② 수직이등분선 ③ 절편 ④ 넓이`,
+s:r`중점 $(4,3)$
+직선 $AB$ 의 기울기는 $1$ 이므로 수직인 기울기는 $-1$
+$$y-3=-(x-4)$$
+$$x+y=7$$
+@G
+$P(7,0),\ Q(0,7)$
+$$\therefore\ \dfrac12\times7\times7=\dfrac{49}{2}$$`,
+g:fg({pts:{O:[0,0,""],A:[2,1,"A(2, 1)"],B:[6,5,"B(6, 5)"],P:[7,0,"P(7, 0)"],R:[0,7,"Q(0, 7)"],M:[4,3,"M"]},hot:["M"],poly:[[["O","P","R"],OR]],seg:[["A","B"],["P","R"]],eq:[["A","M"],["M","B"]],right:[["B","M","R"]]}),
+k:r`수직이등분선 → 절편 → 넓이`,a:r`④ $\dfrac{49}{2}$`},
+78:{h:r`세 변의 수직이등분선의 교점은 꼭짓점까지의 거리가 어떨까요?`,
+p:r`$A(6,1),\ B(-1,2),\ C(2,3)$
+세 변의 수직이등분선의 교점 $D(a,b)$
+구하는 것: $a+b$`,
+d:r`① $\overline{DA}=\overline{DB}=\overline{DC}$ ② 연립`,
+s:r`수직이등분선의 교점은 **외심**
+세 꼭짓점까지의 거리가 같아요.
+$\overline{DA}^2=\overline{DB}^2$ 에서
+$$(a-6)^2+(b-1)^2=(a+1)^2+(b-2)^2$$
+$$7a-b=16$$
+$\overline{DB}^2=\overline{DC}^2$ 에서
+$$3a+b=4$$
+$a=2,~~b=-2$
+@G
+$$\therefore\ a+b=0$$`,
+g:fg({pts:{A:[6,1,"A(6, 1)"],B:[-1,2,"B(-1, 2)"],C:[2,3,"C(2, 3)"],D:[2,-2,"D(2, -2)"]},hot:["D"],seg:[["A","B"],["B","C"],["C","A"]],red:[["D","A"],["D","B"],["D","C"]]}),
+k:r`외심 → **세 거리가 같다**`,a:r`③ $0$`},
+79:{h:r`$k$ 의 값에 관계없이 성립하려면 어떻게 정리할까요?`,
+p:r`$kx-y+2k+3=0$
+$k$ 에 관계없이 점 $(a,b)$ 를 지남
+구하는 것: $a+b$`,
+d:r`① $k$ 로 묶기 ② 항등식`,
+s:r`$k$ 가 있는 항끼리 묶어요.
+$$k(x+2)+(-y+3)=0$$
+$k$ 가 무엇이든 성립하려면
+$$x+2=0,~~-y+3=0$$
+$(a,b)=(-2,3)$
+$$\therefore\ a+b=1$$`,
+k:r`"$k$ 에 관계없이" → $k$ **로 묶기**`,a:r`④ $1$`},
+80:{h:r`$m$ 이 있는 항끼리 묶으면?`,
+p:r`$mx-y+m+4=0$
+$m$ 에 관계없이 점 $P$ 를 지남
+$Q(2,0)$
+구하는 것: $\overline{PQ}$`,
+d:r`① $m$ 으로 묶기 ② 점 $P$ ③ 거리`,
+s:r`$$m(x+1)-(y-4)=0$$
+$m$ 에 관계없이 성립하려면
+$x=-1,~~y=4$
+$$P(-1,4)$$
+@G
+$$\therefore\ \overline{PQ}=\sqrt{3^2+4^2}=5$$`,
+g:fg({pts:{P:[-1,4,"P(-1, 4)"],R:[2,0,"Q(2, 0)"]},seg:[["P","R"]],len:[["P","R","5",10]]}),
+sl:c=>move(c,M80),k:r`정점 = $m$ 을 0으로 만드는 점`,a:r`⑤ $5$`},
+});
+const M95=RL({pt:[-1,0],view:[-5,4,-3,4],min:-2,max:1,step:.25,start:-2,stops:[-.5],pts:[[-1,0,"(-1, 0)",-30,-6],[0,2,"(0, 2)",24,-4]],info:m=>{const d=Math.abs(m-2)/Math.hypot(m,1),ok=Math.abs(m+.5)<1e-9;return[ok?"거리 = √5 !":"거리 ≒ "+d.toFixed(2),ok]}});
+Object.assign(Q,{
+81:{h:r`$k$ 로 묶으면 어떤 두 식이 나올까요?`,
+p:r`$(2k+1)x+(k-1)y-3k=0$
+항상 지나는 점이 $3x+ay-5=0$ 위
+구하는 것: $a$`,
+d:r`① $k$ 로 묶기 ② 정점 ③ 대입`,
+s:r`$$k(2x+y-3)+(x-y)=0$$
+$k$ 에 관계없이 성립하려면
+$$2x+y-3=0,~~x-y=0$$
+정점은 $(1,1)$
+$3x+ay-5=0$ 에 대입하면
+$$3+a-5=0$$
+$$\therefore\ a=2$$
+@G`,
+g:fg({pts:{P:[1,1,"(1, 1)"]},hot:["P"],lines:[[2,1,-3,C1],[1,-1,0,C2],[3,2,-5,"var(--sub)"]],view:[[-1,-1],[3,3]],off:{P:[26,6]}}),
+k:r`$\square k+\triangle=0$ 꼴로 정리 → $\square=0,\ \triangle=0$`,a:r`⑤ $2$`},
+82:{h:r`우변의 $a$ 까지 넘겨서 $k$ 로 묶으면?`,
+p:r`$(k+1)x+(3k-1)y-4k=a$
+$k$ 에 관계없이 점 $(b,2)$ 를 지남
+구하는 것: $a+b$`,
+d:r`① $k$ 로 묶기 ② $(b,2)$ 대입`,
+s:r`$$k(x+3y-4)+(x-y-a)=0$$
+$(b,2)$ 가 두 식을 모두 만족해요.
+$$b+6-4=0$$
+$$b=-2$$
+$$x-y-a=0$$
+$$a=-2-2=-4$$
+$$\therefore\ a+b=-6$$`,
+k:r`정점은 **두 식을 동시에** 만족`,a:r`$-6$`},
+83:{h:r`정점 $P$ 를 먼저 구한 다음, 무게중심의 식은?`,
+p:r`$(k+1)x+(2k+1)y+(k+2)=0$ 이 항상 점 $P$ 를 지남
+$O(0,0),\ A(a,4),\ B(-4,b)$
+$P$ 는 삼각형 $OAB$ 의 무게중심
+구하는 것: $ab$`,
+d:r`① 정점 $P$ ② 무게중심`,
+s:r`$$k(x+2y+1)+(x+y+2)=0$$
+$x+2y+1=0,~~x+y+2=0$ 을 풀면
+$$P(-3,1)$$
+무게중심이므로
+$$\dfrac{a-4}{3}=-3$$
+$$a=-5$$
+$$\dfrac{4+b}{3}=1$$
+$$b=-1$$
+$$\therefore\ ab=5$$
+@G`,
+g:fg({pts:{O:[0,0,""],A:[-5,4,"A(-5, 4)"],B:[-4,-1,"B(-4, -1)"],P:[-3,1,"P(-3, 1)"]},hot:["P"],seg:[["O","A"],["A","B"],["B","O"]]}),
+k:r`정점 → 무게중심 순서로`,a:r`$5$`},
+84:{h:r`점 $(a,b)$ 가 직선 위에 있으니 $a$ 를 $b$ 로 나타내면?`,
+p:r`$(a,b)$ 는 $x-3y+1=0$ 위의 점
+직선 $ax-by=2$ 는 항상 점 $(p,q)$ 를 지남
+구하는 것: $p-q$`,
+d:r`① $a$ 소거 ② $b$ 로 묶기`,
+s:r`$a-3b+1=0$ 이므로 $a=3b-1$
+**한 문자로 정리**해요.
+$$(3b-1)x-by=2$$
+$$b(3x-y)-x-2=0$$
+$b$ 에 관계없이 성립하려면
+$$x=-2,~~y=-6$$
+$$\therefore\ p-q=-2-(-6)=4$$`,
+k:r`**한 문자로 정리**한 뒤 묶기`,a:r`$4$`},
+85:{h:r`교점을 먼저 구하면?`,
+p:r`$2x+y-4=0,\ x-y+1=0$ 의 교점과
+점 $(-1,1)$ 을 지남: $ax-2y+b=0$
+구하는 것: $a+b$`,
+d:r`① 교점 ② 두 점을 지나는 직선 ③ 계수 비교`,
+s:r`두 식을 더하면 $3x-3=0$
+교점은 $(1,2)$
+$$(\text{기울기})=\dfrac{2-1}{1-(-1)}=\dfrac12$$
+$$y-2=\dfrac12(x-1)$$
+$y$의 계수를 $-2$ 로 맞추면
+$$x-2y+3=0$$
+$$\therefore\ a+b=1+3=4$$
+@G`,
+g:fg({pts:{P:[1,2,"(1, 2)"],A:[-1,1,"(-1, 1)"]},hot:["P"],lines:[[2,1,-4,"var(--sub)"],[1,-1,1,"var(--sub)"],[1,-2,3]]}),
+k:r`교점을 구해 **두 점을 지나는 직선**`,a:r`$4$`},
+86:{h:r`$x$절편과 $y$절편이 같은 직선은 어떤 꼴일까요?`,
+p:r`$3x-y-3=0,\ x-2y+4=0$ 의 교점을 지남
+$x$절편 = $y$절편, 원점을 지나지 않음
+$x+ay+b=0$
+구하는 것: $a+b$`,
+d:r`① 교점 ② $x+y=t$ ③ 비교`,
+s:r`연립하면 교점은 $(2,3)$
+두 절편이 $t$ 로 같으면
+$$\dfrac xt+\dfrac yt=1$$
+$$x+y=t$$
+$(2,3)$ 을 대입하면 $t=5$
+$$x+y-5=0$$
+$a=1,~~b=-5$
+$$\therefore\ a+b=-4$$
+@G`,
+g:fg({pts:{P:[2,3,"(2, 3)"],A:[5,0,"5"],B:[0,5,"5"]},hot:["P"],lines:[[1,1,-5]]}),
+k:r`두 절편이 같다 → **기울기** $-1$`,a:r`$-4$`},
+87:{h:r`평행 조건에서 먼저 알 수 있는 것은?`,
+p:r`$3x+y=-5,\ x+2y=5$ 의 교점을 지남
+$2x+y=1$ 에 평행: $y=ax+b$
+구하는 것: $a+b$`,
+d:r`① 교점 ② 기울기 ③ 식`,
+s:r`연립하면 교점은 $(-3,4)$
+$2x+y=1$ 에 평행하므로 기울기는 $-2$
+$$y-4=-2(x+3)$$
+$$y=-2x-2$$
+$$\therefore\ a+b=-4$$`,
+k:r`평행·수직 조건 → **교점 먼저**`,a:r`③ $-4$`},
+88:{h:r`두 직선의 교점은?`,
+p:r`$x-2y-1=0,\ 2x+3y-2=0$ 의 교점과 $(2,-1)$ 을 지남
+두 축과의 교점 $A,B$
+구하는 것: $\overline{AB}$`,
+d:r`① 교점 ② 직선 ③ $A,B$ ④ 거리`,
+s:r`연립하면 교점은 $(1,0)$
+$(1,0),\ (2,-1)$ 을 지나는 직선
+$$y=-x+1$$
+@G
+$A(1,0),\ B(0,1)$
+$$\therefore\ \overline{AB}=\sqrt2$$`,
+g:fg({pts:{A:[1,0,"A(1, 0)"],B:[0,1,"B(0, 1)"],P:[2,-1,"(2, -1)"]},lines:[[1,1,-1]],red:[["A","B"]]}),
+k:r`교점 → 직선 → 절편`,a:r`① $\sqrt2$`},
+89:{h:r`원점을 지나려면 상수항이 어떻게 되어야 할까요?`,
+p:r`$(a+4)x+(3a+1)y-2=0$
+$x+ay+1=0$
+교점과 원점을 지나는 직선의 기울기 $\dfrac54$
+구하는 것: $a$`,
+d:r`① 상수항 없애기 ② 기울기`,
+s:r`교점을 구하지 않고, 두 식을 더해 **상수항만 없애요.**
+첫째 식 + 둘째 식의 $2$배
+$$(a+6)x+(5a+1)y=0$$
+이 직선은 교점도 지나고 원점도 지나요.
+$$-\dfrac{a+6}{5a+1}=\dfrac54$$
+$$-4a-24=25a+5$$
+$$\therefore\ a=-1$$`,
+k:r`교점과 **원점** → 상수항 소거`,a:r`⑤ $-1$`},
+91:{h:r`점과 직선 사이의 거리 공식은?`,
+p:r`점 $(3,1)$, 직선 $4x-3y+1=0$
+구하는 것: 거리`,
+d:r`① 공식에 대입`,
+s:r`$$d=\dfrac{|ax_1+by_1+c|}{\sqrt{a^2+b^2}}$$
+$$d=\dfrac{|12-3+1|}{\sqrt{4^2+3^2}}=2$$
+@G`,
+g:fg({pts:{P:[3,1,"(3, 1)"],H:[1.4,2.2,"H"]},hot:["P"],lines:[[4,-3,1]],red:[["P","H"]],right:[["P","H",[2,3]]],len:[["P","H","2",10,-6]]}),
+k:r`분자: 점을 **대입**
+분모: $x,y$ 계수의 **제곱의 합**`,a:r`① $2$`},
+92:{h:r`거리 공식에 넣으면 어떤 절댓값 식이 될까요?`,
+p:r`점 $(2,-1)$, 직선 $3x+4y+k=0$
+거리 $2$
+구하는 것: 양수 $k$`,
+d:r`① 거리 식 ② 절댓값 풀기`,
+s:r`$$\dfrac{|6-4+k|}{5}=2$$
+$$|k+2|=10$$
+$$k+2=\pm10$$
+$k$ 는 양수이므로
+$$\therefore\ k=8$$`,
+c:r`$|A|=10$ 이면 $A=\pm10$ 두 가지를 모두 써야 해요.`,k:r`거리 조건 → 절댓값 방정식`,a:r`① $8$`},
+93:{h:r`직선 $AB$ 의 식을 먼저 구하면?`,
+p:r`원점과
+두 점 $A(4,0),\ B(0,3)$ 을 지나는 직선
+구하는 것: 거리`,
+d:r`① 직선 ② 거리 공식`,
+s:r`절편형으로 쓰면
+$$\dfrac x4+\dfrac y3=1$$
+$$3x+4y-12=0$$
+@G
+$$\therefore\ d=\dfrac{|-12|}{5}=\dfrac{12}5$$
+**다른 풀이**
+넓이를 두 가지로: $3\times4=5\times d$`,
+g:fg({pts:{O:[0,0,""],A:[4,0,"A(4, 0)"],B:[0,3,"B(0, 3)"],H:[1.44,1.92,"H"]},seg:[["A","B"]],red:[["O","H"]],right:[["O","H","A"]],off:{H:[10,-8]}}),
+k:r`직각삼각형이면 **넓이**로도 높이를 구한다`,a:r`③ $\dfrac{12}{5}$`},
+94:{h:r`평행한 두 직선 사이의 거리 공식은?`,
+p:r`$2x-y-2=0,\ 2x-y+a=0$
+거리 $\sqrt5$
+구하는 것: 모든 $a$ 의 합`,
+d:r`① 거리 공식 ② $a$ 2개 ③ 합`,
+s:r`$x,y$ 의 계수가 같으니 바로 써요.
+$$\dfrac{|a-(-2)|}{\sqrt{2^2+1^2}}=\sqrt5$$
+$$|a+2|=5$$
+$a=3$ 또는 $a=-7$
+@G
+$$\therefore\ -4$$`,
+g:fg({pts:{_a:[0,-2],_b:[2,-3]},lines:[[2,-1,-2,C1],[2,-1,3,C2,"a=3"],[2,-1,-7,C2,"a=-7",.15]],view:[[-3,-8],[5,5]],seg:[["_a","_b",RD]]}),
+k:r`평행선의 거리: $\dfrac{|c-c'|}{\sqrt{a^2+b^2}}$`,a:r`① $-4$`},
+95:{h:r`점 $(-1,0)$ 을 지나는 직선을 $m$ 으로 쓰면?`,
+p:r`직선 $l$ 은 점 $(-1,0)$ 을 지남
+점 $(0,2)$ 와의 거리 $\sqrt5$
+구하는 것: $l$ 의 기울기`,
+d:r`① 직선 세우기 ② 거리 ③ 제곱`,
+s:r`$$y=m(x+1)$$
+$$mx-y+m=0$$
+점 $(0,2)$ 와의 거리
+$$\dfrac{|m-2|}{\sqrt{m^2+1}}=\sqrt5$$
+$$(m-2)^2=5(m^2+1)$$
+$$(2m+1)^2=0$$
+$$\therefore\ m=-\dfrac12$$
+@G
+두 점 사이의 거리가 $\sqrt5$ 라서, 두 점을 이은 선분과 **수직**일 때예요.`,
+g:fg({pts:{P:[-1,0,"(-1, 0)"],R:[0,2,"(0, 2)"]},red:[["P","R"]],lines:[[1,2,1,null,"l"]],right:[["R","P",[1,-1]]],view:[[-3,-2],[3,3]]}),
+sl:c=>move(c,M95),k:r`거리가 두 점 사이의 거리와 같으면 **수직**`,a:r`① $-\dfrac12$`},
+97:{h:r`원점이 꼭짓점일 때 쓰는 넓이 공식은?`,
+p:r`$O(0,0),\ A(4,2),\ B(1,3)$
+구하는 것: 삼각형 $OAB$ 의 넓이`,
+d:r`① 공식에 대입`,
+s:r`@G
+$O$ 와 $A(a,b),\ B(c,d)$ 이면 넓이는
+$$\dfrac12|ad-bc|$$
+$$\therefore\ \dfrac12|4\times3-2\times1|=5$$`,
+g:fg({pts:{O:[0,0,""],A:[4,2,"A(4, 2)"],B:[1,3,"B(1, 3)"]},poly:[[["O","A","B"],OR]],seg:[["O","A"],["A","B"],["B","O"]]}),
+k:r`원점 삼각형: $\dfrac12|ad-bc|$`,a:r`⑤ $5$`},
+98:{h:r`선분 $AB$ 를 밑변으로 하면 높이는?`,
+p:r`$x+y-4=0$ 과 두 축의 교점 $A,B$
+$C(3,3)$
+구하는 것: 삼각형 $ABC$ 의 넓이`,
+d:r`① 밑변 ② 높이 (점과 직선) ③ 넓이`,
+s:r`$A(4,0),\ B(0,4)$
+$$\overline{AB}=4\sqrt2$$
+높이는 $C$ 에서 직선까지의 거리
+$$\dfrac{|3+3-4|}{\sqrt2}=\sqrt2$$
+@G
+$$\therefore\ \dfrac12\times4\sqrt2\times\sqrt2=4$$`,
+g:fg({pts:{A:[4,0,"A(4, 0)"],B:[0,4,"B(0, 4)"],C:[3,3,"C(3, 3)"],H:[2,2,"H"]},poly:[[["A","B","C"],OR]],seg:[["A","B"],["B","C"],["C","A"]],red:[["C","H"]],right:[["C","H","A"]],off:{H:[-12,8]}}),
+k:r`넓이 = $\dfrac12\times$ 밑변 $\times$ **점과 직선의 거리**`,a:r`④ $4$`},
+99:{h:r`한 꼭짓점을 원점으로 옮기면?`,
+p:r`$A(-1,5),\ B(5,2),\ C(2,-1)$
+구하는 것: 삼각형 $ABC$ 의 넓이`,
+d:r`① $A$ 를 원점으로 평행이동 ② 공식`,
+s:r`$A$ 가 원점이 되도록 세 점을 똑같이 옮겨요.
+$B\to(6,-3),\ \ C\to(3,-6)$
+$$\dfrac12\left|6\times(-6)-(-3)\times3\right|$$
+$$\therefore\ \dfrac{27}{2}$$
+@G`,
+g:fg({pts:{A:[-1,5,"A(-1, 5)"],B:[5,2,"B(5, 2)"],C:[2,-1,"C(2, -1)"]},poly:[[["A","B","C"],OR]],seg:[["A","B"],["B","C"],["C","A"]]}),
+k:r`옮겨도 **넓이는 그대로**`,a:r`$\dfrac{27}{2}$`},
+100:{h:r`평행사변형은 합동인 삼각형 몇 개로 나뉠까요?`,
+p:r`$O(0,0),\ A(2,3),\ B(1,4),\ C(-1,1)$
+구하는 것: 평행사변형 $OABC$ 의 넓이`,
+d:r`① 삼각형 $OAC$ ② 2배`,
+s:r`대각선 $AC$ 를 그으면 합동인 삼각형 $2$개
+@G
+$$\triangle OAC=\dfrac12|2\times1-3\times(-1)|=\dfrac52$$
+$$\therefore\ 2\times\dfrac52=5$$`,
+g:fg({pts:{O:[0,0,""],A:[2,3,"A(2, 3)"],B:[1,4,"B(1, 4)"],C:[-1,1,"C(-1, 1)"]},poly:[[["O","A","C"],OR]],seg:[["O","A"],["A","B"],["B","C"],["C","O"]],dash:[["A","C"]]}),
+k:r`평행사변형 = 삼각형의 **2배**`,a:r`$5$`},
+101:{h:r`$A$ 를 원점으로 옮기면 $B,C$ 는?`,
+p:r`$A(2,5),\ B(0,-2),\ C(a,0)$
+넓이 $12$
+구하는 것: 정수 $a$`,
+d:r`① 평행이동 ② 넓이 식 ③ 정수 고르기`,
+s:r`$A$ 가 원점이 되도록 옮기면
+$B\to(-2,-7),\ \ C\to(a-2,-5)$
+$$\dfrac12\left|10+7(a-2)\right|=12$$
+$$|7a-4|=24$$
+$a=4$ 또는 $a=-\dfrac{20}{7}$
+정수이므로
+$$\therefore\ a=4$$
+@G`,
+g:fg({pts:{A:[2,5,"A(2, 5)"],B:[0,-2,"B(0, -2)"],C:[4,0,"C(4, 0)"]},poly:[[["A","B","C"],OR]],seg:[["A","B"],["B","C"],["C","A"]]}),
+k:r`넓이가 주어지면 **절댓값 방정식**`,a:r`$4$`},
+102:{h:r`삼각형의 꼭짓점은 어떻게 구할까요?`,
+p:r`$x-y+1=0$
+$x+7y+9=0$
+$3x+y-13=0$
+구하는 것: 세 직선으로 둘러싸인 삼각형의 넓이`,
+d:r`① 교점 3개 ② 평행이동 ③ 공식`,
+s:r`두 개씩 연립하면 세 교점은
+$$(-2,-1),\ (3,4),\ (5,-2)$$
+@G
+$(-2,-1)$ 을 원점으로 옮기면
+$(5,5),\ (7,-1)$
+$$\therefore\ \dfrac12|5\times(-1)-5\times7|=20$$`,
+g:fg({pts:{A:[-2,-1,"(-2, -1)"],B:[3,4,"(3, 4)"],C:[5,-2,"(5, -2)"]},poly:[[["A","B","C"],OR]],lines:[[1,-1,1,C1],[1,7,9,C2],[3,1,-13,"var(--sub)"]]}),
+k:r`세 직선 → **교점 3개** → 넓이`,a:r`$20$`},
+103:{h:r`각의 이등분선 위의 점의 특징은?`,
+p:r`$x+2y-1=0,\ 2x-y+3=0$
+각의 이등분선 중 기울기가 양수
+구하는 것: 직선의 방정식`,
+d:r`① 거리가 같다 ② 절댓값 풀기 ③ 고르기`,
+s:r`이등분선 위의 점은 두 직선까지의 **거리가 같아요.**
+분모가 모두 $\sqrt5$ 이므로
+$$x+2y-1=\pm(2x-y+3)$$
+$+$ 이면 $x-3y+4=0$
+$-$ 이면 $3x+y+2=0$
+@G
+기울기가 양수인 것은
+$$\therefore\ x-3y+4=0$$`,
+g:fg({pts:{P:[-1,1,""]},lines:[[1,2,-1,"var(--sub)"],[2,-1,3,"var(--sub)"],[1,-3,4,C1],[3,1,2,C2]],view:[[-4,-2],[2,4]]}),
+k:r`이등분선은 **2개**, 서로 수직`,a:r`② $x-3y+4=0$`},
+104:{h:r`같은 거리에 있는 점 $P(x,y)$ 의 식을 세워 볼까요?`,
+p:r`$x+2y-1=0,\ 2x+y+1=0$ 에서 같은 거리의 점 $P$
+구하는 것: 자취 중 원점을 지나는 것`,
+d:r`① 거리가 같다 ② 절댓값 풀기 ③ 원점 확인`,
+s:r`$$|x+2y-1|=|2x+y+1|$$
+$$x+2y-1=\pm(2x+y+1)$$
+$+$ 이면 $x-y+2=0$
+$-$ 이면 $x+y=0$
+@G
+원점을 지나는 것은 상수항이 없는
+$$\therefore\ x+y=0$$`,
+g:fg({pts:{P:[-1,1,""]},lines:[[1,2,-1,"var(--sub)"],[2,1,1,"var(--sub)"],[1,-1,2,C2],[1,1,0,C1,"x+y=0"]],view:[[-4,-2],[2,4]]}),
+k:r`자취 → 점을 $(x,y)$ 로 놓고 **조건식**`,a:r`② $x+y=0$`},
+106:{h:r`각의 이등분선 위의 점의 특징은?`,
+p:r`$2x+y+1=0,\ x-2y+2=0$
+이등분선: $ax+by-1=0$ 또는 $cx+dy+3=0$
+구하는 것: $a+b+c+d$`,
+d:r`① 절댓값 식 ② 두 직선 ③ 상수항 맞추기`,
+s:r`분모가 $\sqrt5$ 로 같으므로
+$$2x+y+1=\pm(x-2y+2)$$
+$+$ 이면 $x+3y-1=0$
+$$a=1,~~b=3$$
+$-$ 이면 $3x-y+3=0$
+$$c=3,~~d=-1$$
+@G
+$$\therefore\ a+b+c+d=6$$`,
+g:fg({pts:{_p:[-.8,.6]},lines:[[2,1,1,"var(--sub)"],[1,-2,2,"var(--sub)"],[1,3,-1,C1],[3,-1,3,C2]],view:[[-4,-2],[2,4]]}),
+k:r`**상수항**을 문제의 식과 똑같이 맞춰 비교`,a:r`$6$`},
+107:{h:r`각의 이등분선의 식을 세우면?`,
+p:r`$2x+3y+2=0,\ 3x-2y+2=0$
+구하는 것: 이등분선의 방정식 모두 고르기`,
+d:r`① 절댓값 식 ② 두 직선`,
+s:r`분모가 $\sqrt{13}$ 으로 같으므로
+$$2x+3y+2=\pm(3x-2y+2)$$
+$+$ 이면 $x-5y=0$
+$-$ 이면 $5x+y+4=0$
+@G
+따라서 ㄴ, ㄷ`,
+g:fg({pts:{_p:[-.77,-.15]},lines:[[2,3,2,"var(--sub)"],[3,-2,2,"var(--sub)"],[1,-5,0,C1],[5,1,4,C2]],view:[[-3,-2],[2,2]]}),
+k:r`계수의 제곱의 합이 같으면 **더하고 빼기**`,a:r`③ ㄴ, ㄷ`},
+108:{h:r`$d=2d'$ 을 거리 공식으로 쓰면?`,
+p:r`$l:2x-y-1=0,\ l':x+2y-1=0$
+$d=2d'$ 인 점 $P$
+구하는 것: 점 $P$ 의 자취의 방정식`,
+d:r`① 거리 식 ② 절댓값 풀기`,
+s:r`$P(x,y)$ 라 하면
+$$\dfrac{|2x-y-1|}{\sqrt5}=\dfrac{2|x+2y-1|}{\sqrt5}$$
+$$2x-y-1=\pm2(x+2y-1)$$
+$+$ 이면 $y=\dfrac15$
+$-$ 이면 $4x+3y-3=0$
+@G
+$$\therefore\ y=\dfrac15,~~4x+3y-3=0$$`,
+g:fg({pts:{_p:[.6,.2]},lines:[[2,-1,-1,"var(--sub)",'l'],[1,2,-1,"var(--sub)"],[0,5,-1,C1],[4,3,-3,C2]],view:[[-1,-1.5],[2.5,2]]}),
+c:r`$d=2d'$ 의 $2$ 는 $d'$ **쪽**에 곱해요.
+직선이 **2개** 나와요.`,k:r`거리의 비 조건도 **절댓값 2가지**`,a:r`$y=\dfrac15$ 또는 $4x+3y-3=0$`},
+});
+const FORM="https://docs.google.com/forms/d/e/1FAIpQLSe_-ZDQCsJPoygNVbzCdIXwV59EbY57s-dg1EzUOxn-xlVN3g/formResponse";
+const CODES={"72d9f5b63995eb4df8bf88dd8c12f47289600b3c35513638e8dd20d731ae6888":"테스트","e49fb40e31c5e57e52ecd9c0c8a2ca4adf4edad4eadaca83cf8947fa1cb1eb63":"테스트","8a887ef6569ea64d6c47be254d04c354b814982f950bb571b9e2b8ecbcabe7b7":"테스트","360980cd80d1d043485f9aebfe9b3fa0b178b506be8cba249515bc286fd0ab43":"윈터A","62ddec5a9d691c19d15665faf2aa5f9ce9df0e96bdeaf19d86a83d73e93bf854":"윈터A","d2e4f9a6c4103f6609458cac402aeb26bab66123c3b25e336c7d13f95644d75e":"윈터A","3de0aadd85f0ef622cf79190b27a040e6d3010646047ec6e5192311b61273ae0":"윈터A","293d3fd4806e789739c95a72c87476b8e2fcb81f00c33f152f459cd4174c38bc":"윈터A","7ce04ba411c1396a9ee3313085759246a98010414d4ad5da454383169d2043ba":"윈터A","d4de1f0baed813a196394e95f42bdb4768a85092ed9ecd3e44c5fea74d3299a9":"윈터A","e6586a058520ded479b7def3d0e991be0106fb18466465f781c40ce2432c6a09":"윈터A","6db94536eb762792df06f84df717e94bbdc767e3ba24ab55db2e9277df10978f":"윈터A","31acea8ab66edf8af1ec49a644bbc35bad2793873877bbfccf9597fbe5343e70":"윈터A","aef640331d882fdc8b03c532c9a7584a1e9d9de289ac84faacf82e7433e56b25":"수금A","88227cae567bc066c25d3403ad5e356c1daf3e516256554ed59ce529f8ac520a":"수금A","f497542985b52802988186b5fa6ccc42a62ab764eb8cb8132cab03a4a1a5fab0":"수금A","b49615ffdb618ca731637d1d4523b837e2fdf4e901f29acf91fa0512f0ad5cc3":"수금A","a3a2af0b56e215dffb366ad107fa6f4d9146afeeee47fa2c350da6aa495acce0":"수금A","fcbb8672057df5c3818392b7ace76e95210b5acd851517b9e75f613a28829367":"수금A","48d9f3267c4c030115d82926fe464c484b74f7b310a7a7ecec8a1018d8fe44cf":"수금A","3b65d1550e224fdf0acc3edafc1ea7d8d9b18e1f06bbe4fb002b15cbdd59966e":"수금A","6e7bdfcea5861d367a52a0fb9384b313f07f7f6caeea1d5a9dd9cb7020f2954e":"선생님"};
+function sec(){const t=Date.now(),a=Math.round((t-T0)/1000),b=Math.round((t-T1)/1000);T1=t;return a+"초_직전"+b+"초"}
+let T0=0,T1=0,me=null,quiet=false;
+function log(a,q){if(!me||quiet||me.c=="선생님"||me.n=="김이슬")return;const p=new URLSearchParams({"entry.994953491":me.c,"entry.783102880":me.n,"entry.316395085":a,"entry.314694437":q=="-"?"공수2":"공수2-"+q,"entry.369751908":me.p});
+try{fetch(FORM,{method:"POST",mode:"no-cors",body:p}).catch(()=>post2(p))}catch(e){post2(p)}}
+function post2(p){const f=document.createElement("form");f.method="POST";f.action=FORM;f.target="hf";p.forEach((v,k)=>{const i=document.createElement("input");i.type="hidden";i.name=k;i.value=v;f.append(i)});document.body.append(f);f.submit();f.remove()}
+function fb(n){const d=document.createElement("div");d.className="s";d.style.setProperty("--k","#7a6bd0");d.innerHTML="<b>🙋‍♀️ 어땠어요?</b><div class='fb'><button data-v='이해'>😊 이해했어요</button><button data-v='어려움'>🤔 아직 어려워요</button></div>";d.querySelectorAll("button").forEach(b=>b.onclick=()=>{log(b.dataset.v,n);d.innerHTML="<b>🙋‍♀️ 어땠어요?</b><br>"+(b.dataset.v=="이해"?"좋아요! 😊":"괜찮아요, 수업 때 같이 봐요! 🤔")+" 기록했어요."});$("out").append(d)}
+function gate(){const g=$("gate");$("app").hidden=true;g.hidden=false;
+g.innerHTML='<h2>누구예요? 👋</h2><p>선생님께 받은 접속코드 6자리를 입력해 주세요.<br>사용 기록 확인용이고 선생님만 봐요.</p><input id="gp" maxlength="6" placeholder="접속코드" autocomplete="off" autocapitalize="characters"><p id="ge" hidden>코드가 맞지 않아요. 다시 확인해 주세요.</p><button id="go" disabled>시작하기</button>';
+$("gp").oninput=e=>{e.target.value=e.target.value.toUpperCase().replace(/[^A-Z0-9]/g,"");$("go").disabled=e.target.value.length!=6;$("ge").hidden=true};
+$("gp").onkeydown=e=>{if(e.key=="Enter")$("go").click()};
+$("go").onclick=async()=>{const k=$("gp").value,b=await crypto.subtle.digest("SHA-256",new TextEncoder().encode(k)),c=CODES[[...new Uint8Array(b)].map(x=>x.toString(16).padStart(2,"0")).join("")];if(!c){$("ge").hidden=false;return}me={c,n:c=="선생님"?"김이슬":k,p:""};try{localStorage.setItem("iseul_code_a",JSON.stringify(me))}catch(e){}start()}}
+function start(){T0=T1=Date.now();$("gate").hidden=true;$("app").hidden=false;const w=$("who");w.textContent="";const s=document.createElement("span");s.textContent="👤 "+me.c+" "+me.n+" · ";const a=document.createElement("a");a.textContent="바꾸기";a.onclick=()=>{me=null;try{localStorage.removeItem("iseul_code_a")}catch(e){}gate()};w.append(s,a);log("접속","-")}
+function graph(g){if(g.svg)return '<div class="gw">'+g.svg+"</div>";if(g.slot)return '<div class="gw"></div>';
+let ys=[0],xs=g.x;const f=g.c.map(c=>{const p=[];for(let i=0;i<=60;i++){const x=c[1]+(c[2]-c[1])*i/60;p.push([x,c[0](x)]);ys.push(c[0](x))}return p});
+if(g.dash)for(let i=0;i<=80;i++)ys.push(g.dash(xs[0]+(xs[1]-xs[0])*i/80));let lo=Math.min(...ys),hi=Math.max(...ys),m=(hi-lo)*.26;lo-=m;hi+=m;
+const X=x=>20+(x-xs[0])/(xs[1]-xs[0])*320,Y=y=>230-(y-lo)/(hi-lo)*220;
+const path=(p,st)=>`<path d="M${p.map(q=>X(q[0])+" "+Y(q[1])).join("L")}" fill="none" ${st}/>`;
+let L="",o=`<svg viewBox="0 0 360 250" role="img" aria-label="그래프"><path d="M358 ${Y(0)}l-11 -5v10zM${X(0)} 1l-5 11h10z" fill="var(--sub)"/><path d="M10 ${Y(0)}H350M${X(0)} 6V240" stroke="var(--sub)" fill="none"/>`;
+const ax=(x,y,t)=>L+=`<span class="ax" style="left:${x/3.6}%;top:${y/2.5}%">${katex.renderToString(t)}</span>`;ax(352,Y(0)-11,g.h);ax(X(0)+13,9,g.v);ax(X(0)+(g.or?10:-9),Y(0)+10,"\\mathrm{O}");if(g.dash){const p=[];for(let i=0;i<=80;i++){const x=xs[0]+(xs[1]-xs[0])*i/80,y=g.dash(x);p.push([x,y])}o+=path(p,'stroke="var(--sub)" stroke-dasharray="3 4"')}
+f.forEach((p,i)=>o+=path(p,`stroke="${["var(--main)","#2f6fd6","#a23fb5","#d0342c"][(g.col?g.col[i]:i)%4]}" stroke-width="3"`));if(g.k){o+=`<path d="M20 ${Y(g.k[0])}H340" stroke="#d9772b" stroke-width="2"/>`;ax(326,Y(g.k[0])-11,g.k[1])}
+for(const [x,t,y] of (g.xl||[])){const a=X(x),z=Y(0),up=y<0;o+=`<path d="M${a} ${z}V${Y(y)}" stroke="var(--sub)" stroke-dasharray="4 3"/><path d="M${a} ${z-4}v8" stroke="var(--ink)"/>`;L+=`<span class="lb" style="left:${a/3.6}%;top:${z/2.5}%;transform:translate(-50%,${up?"calc(-100% - 6px)":"6px"})">${katex.renderToString(t)}</span>`}
+g.pt.forEach(([x,y,t,open],i)=>{const a=X(x),b=Y(y),end=a>270?"end":a<90?"start":"middle";o+=`<path d="M${a} ${Y(0)}V${b}" stroke="var(--sub)" stroke-dasharray="4 3"/><circle cx="${a}" cy="${b}" r="4" stroke="var(--main)" stroke-width="2" fill="${open?"var(--card)":"var(--main)"}"/>`;if(t)L+=`<span class="lb" style="left:${a/3.6}%;top:${b/2.5}%;transform:translate(${x===0?"calc(-100% - 8px),-50%":(a>270?"-90%":a<90?"-10%":"-50%")+","+(y<=0?"8px":"calc(-100% - 6px)")})">${katex.renderToString(t,{throwOnError:false})}</span>`});
+return `<div class="gw">${o}</svg>${L}</div>`}
+function fig(g){const P=Object.values(g.pts),xs=P.map(p=>p[0]),ys=P.map(p=>p[1]),x0=Math.min(...xs),y1=Math.max(...ys),u=Math.min(290/(Math.max(...xs)-x0),200/(y1-Math.min(...ys))),H=(y1-Math.min(...ys))*u+90;
+const M={};for(const k in g.pts)M[k]=[35+(g.pts[k][0]-x0)*u,40+(y1-g.pts[k][1])*u];
+const cx=P.length&&Object.values(M).reduce((a,p)=>a+p[0],0)/P.length,cy=Object.values(M).reduce((a,p)=>a+p[1],0)/P.length;
+const un=(a,b)=>{const d=Math.hypot(b[0]-a[0],b[1]-a[1])||1;return[(b[0]-a[0])/d,(b[1]-a[1])/d]};
+let L="",o=`<svg viewBox="0 0 360 ${H}" role="img" aria-label="도형">`;
+if(g.fill)o+=`<polygon points="${[...g.fill].map(k=>M[k])}" fill="#e8a33d" opacity=".22"/>`;
+for(const [k,r] of (g.circ||[]))o+=`<circle cx="${M[k][0]}" cy="${M[k][1]}" r="${r*u}" fill="none" stroke="var(--ink)" stroke-width="1.8"/>`;
+for(const [k,r] of (g.arc||[]))o+=`<path d="M${M[k][0]-r*u} ${M[k][1]}A${r*u} ${r*u} 0 0 1 ${M[k][0]+r*u} ${M[k][1]}" fill="none" stroke="var(--ink)" stroke-width="1.8"/>`;
+for(const [a,b] of g.lines)o+=`<path d="M${M[a]}L${M[b]}" stroke="var(--ink)" stroke-width="1.8" fill="none"/>`;
+for(const [a,v,b] of (g.right||[])){const V=M[v],p=un(V,M[a]),q=un(V,M[b]);o+=`<path d="M${V[0]+p[0]*10} ${V[1]+p[1]*10}l${q[0]*10} ${q[1]*10}l${-p[0]*10} ${-p[1]*10}" fill="none" stroke="var(--ink)"/>`}
+for(const [a,b,t,flip] of (g.len||[])){const A=M[a],B=M[b],d=un(A,B),m=[(A[0]+B[0])/2,(A[1]+B[1])/2];let n=[-d[1],d[0]];if(n[0]*(m[0]-cx)+n[1]*(m[1]-cy)<0||(a+b)=="CH")n=[-n[0],-n[1]];if((a+b)=="CH")n=[1,0];if(flip)n=[-n[0],-n[1]];
+o+=`<path d="M${A}Q${m[0]+n[0]*32} ${m[1]+n[1]*32} ${B}" fill="none" stroke="var(--main)" stroke-dasharray="4 3"/>`;
+L+=`<span class="lb" style="left:${(m[0]+n[0]*25)/3.6}%;top:${(m[1]+n[1]*25)/H*100}%;transform:translate(-50%,-50%)">${katex.renderToString(t,{throwOnError:false})}</span>`}
+for(const k in M){if((g.hid||[]).includes(k))continue;const d=un([cx,cy],M[k]);o+=`<circle cx="${M[k][0]}" cy="${M[k][1]}" r="2.5"/><text x="${M[k][0]+d[0]*13}" y="${M[k][1]+d[1]*13+5}" text-anchor="middle">${k}</text>`}
+return `<div class="gw">${o}</svg>${L}</div>`}
+const $=id=>document.getElementById(id);
+/* 화면보다 긴 수식은 =, ⇒ 앞에서 줄바꿈 (그래도 길면 +,- 앞, 마지막엔 글자 축소) */
+function cut(x,re){const o=[];let dp=0,last=0;const tk=/\\[a-zA-Z]+|\\[\s\S]|[\s\S]/g;let m;while((m=tk.exec(x))){const t=m[0];
+if(["{","(","[","\\{","\\left","\\begin"].includes(t))dp++;else if(["}",")","]","\\}","\\right","\\end"].includes(t))dp--;
+else if(!dp&&re.test(t)&&x.slice(last,m.index).replace(/\\[ ,;!]|\\q?quad|\s/g,"")){o.push(x.slice(last,m.index));last=m.index}}o.push(x.slice(last));return o}
+const REL=/^(=|<|>|\\(Rightarrow|Leftrightarrow|le|ge|ne|neq|leq|geq|approx))$/,ADD=/^[+-]$/;
+function fit(d){const W=d.clientWidth-22;if(W<=0||!window.katex)return;
+d.querySelectorAll(".katex").forEach(k=>{if(k.closest(".lb,.ax,.fit"))return;const h=k.querySelector(".katex-html"),a=k.querySelector("annotation");if(!h||!a)return;
+const wide=e=>[...e.querySelectorAll(".base")].reduce((t,b)=>t+b.getBoundingClientRect().width,0);if(wide(h)<=W)return;
+const disp=!!k.closest(".katex-display"),box=document.createElement("span");box.className="fit"+(disp?" mid":"");const old=disp?k.closest(".katex-display"):k;old.after(box);
+const draw=(e,x)=>katex.render((disp?"\\displaystyle ":"")+(/^\s*([=<>+-]|\\(Rightarrow|Leftrightarrow|le|ge|ne))/.test(x)?"{}":"")+x,e,{throwOnError:false});
+const line=()=>{const e=document.createElement("span");e.className="ln";box.append(e);return e};
+const w=x=>{const e=line();draw(e,x);const v=wide(e);e.remove();return v};
+let parts=cut(a.textContent,REL).flatMap((p,i)=>w(p)>W-(i?0:40)?cut(p,ADD):[p]),cur="",rows=[];
+parts.forEach(p=>{if(cur&&w(cur+p)>W-(rows.length?0:40)){rows.push(cur);cur=p}else cur+=p});rows.push(cur);
+rows.forEach((x,i)=>{if(i)box.append(document.createElement("br"));const e=line();draw(e,x);const v=wide(e);if(v>W)e.style.fontSize=(W/v*.98)+"em"});old.remove()})}
+/* 화살표가 줄 끝에 혼자 남지 않게 뒤의 짧은 수식과 묶기 */
+function glue(d){const W=d.clientWidth;d.querySelectorAll(".katex").forEach(k=>{const m=k.previousSibling?k:k.parentElement,t=m.previousSibling;if(!t||t.nodeType!==3||!/→\u00a0$/.test(t.data)||k.getBoundingClientRect().width>W-60)return;
+const w=document.createElement("span");w.style.whiteSpace="nowrap";t.data=t.data.slice(0,-2);w.append("→\u00a0");m.before(w);w.append(m)})}
+/* 콤마 뒤 줄바꿈 (좌표·괄호 안 콤마는 그대로) */
+function parts(m){if(/\\begin/.test(m))return[m];const o=[];let d=0,last=0;const tk=/\\left|\\right|,(?:\\qquad|\\quad|\\[ ;,]| )+|\\\{|\\\}|\\[a-zA-Z]+|\\[\s\S]|[\s\S]/g;let x;while((x=tk.exec(m))){const t=x[0];
+if(t==="{"||t==="("||t==="["||t==="\\{"||t==="\\left")d++;else if(t==="}"||t===")"||t==="]"||t==="\\}"||t==="\\right")d--;else if(t[0]===","&&t.length>1&&d<=0){o.push(m.slice(last,x.index));last=x.index+t.length}}
+o.push(m.slice(last));return o.every(v=>/[=<>]|\\(le|ge|ne|neq|leq|geq)(?![a-z])/.test(v))?o:[m]}
+function br(text){return text.split(/(\$\$[^$]*\$\$|\$[^$]*\$)/).map((t,i)=>{if(!(i%2))return t.replace(/,[ \t]+(?![ㄱ-ㅎ](?!\.))/g,"\n").replace(/,$/,"\n");const q=t.startsWith("$$")?"$$":"$";return parts(t.slice(q.length,-q.length)).map(v=>q+v+q).join("\n")}).join("")}
+/* '이므로·이면' 문장이 한 줄에 안 들어가면 결론을 다음 줄로 */
+function so(d){const W=d.clientWidth-20,stop=n=>!n||n.nodeName==="BR"||(n.nodeType===1&&(n.matches(".katex-display,.gw,svg,div,.mid")));
+for(const t of [...d.childNodes]){if(t.nodeType!==3)continue;const m=/(므로|이면|하면) +/.exec(t.data);if(!m)continue;
+let a=t,b=t;while(!stop(a.previousSibling))a=a.previousSibling;while(!stop(b.nextSibling))b=b.nextSibling;
+const seg=[];for(let n=a;;n=n.nextSibling){seg.push(n);if(n===b)break}
+const w=document.createElement("span");w.style.whiteSpace="nowrap";a.before(w);w.append(...seg);const over=w.getBoundingClientRect().width>W;w.replaceWith(...seg);
+if(over){const rest=t.splitText(m.index+m[0].length);t.data=t.data.trimEnd();rest.before(document.createElement("br"))}}}
+/* 392번: y절편 a를 움직여 교점 개수 보기 */
+function slide392(card){const W=360,H=330,X=x=>(x+3)*60,Y=y=>(5.2-y)*42+6;
+const d=document.createElement("div");d.className="sl";
+const c=[];for(let i=0;i<=200;i++){const x=-1.85+3.7*i/200;c.push(X(x)+" "+Y(Math.abs(2*x*x-2)))}
+d.innerHTML='<div>👆 <b>a를 움직여 보세요</b></div><div class="st" aria-live="polite"></div><svg viewBox="0 0 '+W+' '+H+'" role="img" aria-label="움직이는 그래프"><path d="M6 '+Y(0)+'H354M'+X(0)+' 8V'+Y(-2.4)+'" stroke="var(--sub)" fill="none"/><path d="M359 '+Y(0)+'l-10 -4v8zM'+X(0)+' 2l-4 10h8z" fill="var(--sub)"/><path d="M'+c.join("L")+'" fill="none" stroke="var(--main)" stroke-width="3"/><line stroke="#d0342c" stroke-width="3"/><g></g><text x="'+X(-1)+'" y="'+(Y(0)+17)+'" text-anchor="middle">-1</text><text x="'+X(1)+'" y="'+(Y(0)+17)+'" text-anchor="middle">1</text><text x="'+(X(0)-12)+'" y="'+(Y(0)+17)+'">O</text><text x="348" y="'+(Y(0)-8)+'">x</text><text x="'+(X(0)+8)+'" y="14">y</text></svg><div class="ends"><span>← a 작아짐</span><span>a 커짐 →</span></div><input type="range" min="-2" max="3" step="0.125" value="0" aria-label="y절편 a"><button type="button">▶ 자동재생</button>';
+const q=e=>d.querySelector(e),st=q(".st"),ln=q("line"),dots=q("g"),rg=q("input"),bt=q("button");
+const frac=a=>{let n=Math.round(a*8),m=8;while(n%2==0&&m>1){n/=2;m/=2}return katex.renderToString(m>1?(n<0?"-":"")+"\\dfrac{"+Math.abs(n)+"}{"+m+"}":String(n))};
+function draw(){const a=+rg.value,r=[];
+for(const [A,C,mid] of [[2,-2-a,false],[-2,2-a,true]]){const D=1-4*A*C;if(D<-1e-9)continue;
+for(const sg of [1,-1]){const x=(1+sg*Math.sqrt(Math.max(D,0)))/(2*A);
+if((mid?Math.abs(x)<=1+1e-9:Math.abs(x)>=1-1e-9)&&!r.some(v=>Math.abs(v-x)<1e-6))r.push(x)}}
+const lo=Math.max(-3,-2.4-a),hi=Math.min(3,5.1-a);
+ln.setAttribute("x1",X(lo));ln.setAttribute("y1",Y(lo+a));ln.setAttribute("x2",X(hi));ln.setAttribute("y2",Y(hi+a));
+dots.innerHTML=r.map(x=>'<circle cx="'+X(x)+'" cy="'+Y(x+a)+'" r="5" fill="#2747c9" stroke="#fff" stroke-width="1.5"/>').join("")+'<circle cx="'+X(0)+'" cy="'+Y(a)+'" r="3.5" fill="#d0342c"/>';
+st.innerHTML="y = x + a &nbsp; a = "+frac(a)+"<br><b"+(r.length==4?' style="color:#d0342c"':"")+">교점 "+r.length+"개</b>"}
+let t=null;
+const stop=()=>{clearTimeout(t);t=null;bt.textContent="▶ 자동재생"};
+function step(){if(!d.isConnected)return stop();rg.value=+rg.value+.125;draw();const a=+rg.value;
+if(a>=3)return stop();t=setTimeout(step,[-1,1,2.125].includes(a)?1500:200)}
+bt.onclick=()=>{if(t)return stop();if(+rg.value>=3||+rg.value==0)rg.value=-2;draw();bt.textContent="⏸ 멈춤";t=setTimeout(step,600)};
+rg.oninput=()=>{stop();draw()};draw();
+const g=card.querySelector(".gw");g?g.after(d):card.append(d)}
+/* 가로선 y=값 을 움직여 교점 보기 (398, 403번) */
+const S398={v:"k",x:[-3.5,3.5],y:[-1.2,7],f:x=>Math.abs(x*x-4),d:[-3.3,3.3],min:-1,max:5.5,start:2,stops:[0,4],open:[],ticks:[-2,2],
+roots:k=>k<0?[]:[...new Set([4+k,4-k].filter(t=>t>=0).flatMap(t=>[-Math.sqrt(t),Math.sqrt(t)]).map(x=>Math.round(x*1e6)/1e6))],name:"교점(실근)",good:n=>n==4};
+const S403={v:"a",x:[-.8,3.8],y:[-4.3,2.4],f:x=>-x*x+2*x,d:[0,3],min:-4,max:2,start:.5,stops:[-3,0,1],open:[0,3],ticks:[1,2,3],
+roots:a=>a>1?[]:[...new Set([1-Math.sqrt(1-a),1+Math.sqrt(1-a)])].filter(x=>x>1e-9&&x<3-1e-9),name:"0<x<3의 근",good:n=>n>0};
+function slider(card,o){const W=360,H=330,[x0,x1]=o.x,[y0,y1]=o.y,X=x=>10+(x-x0)/(x1-x0)*340,Y=y=>320-(y-y0)/(y1-y0)*310;
+const c=[];for(let i=0;i<=240;i++){const x=o.d[0]+(o.d[1]-o.d[0])*i/240;c.push(X(x)+" "+Y(o.f(x)))}
+const d=document.createElement("div");d.className="sl";
+d.innerHTML='<div>👆 <b>'+o.v+'를 움직여 보세요</b></div><div class="st" aria-live="polite"></div><svg viewBox="0 0 '+W+' '+H+'" role="img" aria-label="움직이는 그래프"><path d="M6 '+Y(0)+'H354M'+X(0)+' 8V324" stroke="var(--sub)" fill="none"/><path d="M359 '+Y(0)+'l-10 -4v8zM'+X(0)+' 2l-4 10h8z" fill="var(--sub)"/><path d="M'+c.join("L")+'" fill="none" stroke="var(--main)" stroke-width="3"/><line x1="8" x2="352" stroke="#d0342c" stroke-width="3"/><g></g>'
++o.open.map(x=>'<circle cx="'+X(x)+'" cy="'+Y(o.f(x))+'" r="5" fill="var(--card)" stroke="var(--main)" stroke-width="2"/>').join("")
++o.ticks.map(x=>'<path d="M'+X(x)+' '+(Y(0)-4)+'v8" stroke="var(--ink)"/><text x="'+X(x)+'" y="'+(Y(0)+17)+'" text-anchor="middle">'+x+'</text>').join("")
++'<text x="'+(X(0)-13)+'" y="'+(Y(0)+17)+'">O</text><text x="348" y="'+(Y(0)-8)+'">x</text><text x="'+(X(0)+8)+'" y="14">y</text></svg><div class="ends"><span>← '+o.v+' 작아짐</span><span>'+o.v+' 커짐 →</span></div><input type="range" min="'+o.min+'" max="'+o.max+'" step="0.25" value="'+o.start+'" aria-label="'+o.v+'"><button type="button">▶ 자동재생</button>';
+const q=e=>d.querySelector(e),st=q(".st"),ln=q("line"),dots=q("g"),rg=q("input"),bt=q("button");
+const frac=a=>{let n=Math.round(a*4),m=4;while(n%2==0&&m>1){n/=2;m/=2}return katex.renderToString(m>1?(n<0?"-":"")+"\\dfrac{"+Math.abs(n)+"}{"+m+"}":String(n))};
+function draw(){const a=+rg.value,r=o.roots(a);ln.setAttribute("y1",Y(a));ln.setAttribute("y2",Y(a));
+dots.innerHTML=r.map(x=>'<circle cx="'+X(x)+'" cy="'+Y(a)+'" r="5" fill="#2747c9" stroke="#fff" stroke-width="1.5"/>').join("");
+st.innerHTML="y = "+o.v+" &nbsp; "+o.v+" = "+frac(a)+"<br><b"+(o.good(r.length)?' style="color:#d0342c"':"")+">"+o.name.replace("<","&lt;")+" "+r.length+"개</b>"}
+let t=null;
+const stop=()=>{clearTimeout(t);t=null;bt.textContent="▶ 자동재생"};
+function step(){if(!d.isConnected)return stop();rg.value=+rg.value+.25;draw();const a=+rg.value;
+if(a>=o.max)return stop();t=setTimeout(step,o.stops.includes(a)?1500:220)}
+bt.onclick=()=>{if(t)return stop();if(+rg.value>=o.max||+rg.value==o.start)rg.value=o.min;draw();bt.textContent="⏸ 멈춤";t=setTimeout(step,600)};
+rg.oninput=()=>{stop();draw()};draw();
+const g=card.querySelector(".gw");g?g.after(d):card.append(d)}
+/* 값을 움직여 그림이 바뀌는 슬라이더 */
+function frac(a){let n=Math.round(a*16),m=16;while(n%2==0&&m>1){n/=2;m/=2}return katex.renderToString(m>1?(n<0?"-":"")+"\\dfrac{"+Math.abs(n)+"}{"+m+"}":String(n))}
+function mover(card,o){const d=document.createElement("div");d.className="sl";
+d.innerHTML='<div>👆 <b>'+o.v+'를 움직여 보세요</b></div><div class="st" aria-live="polite"></div><svg viewBox="0 0 360 '+o.H+'" role="img" aria-label="움직이는 그림"></svg><div class="ends"><span>← '+o.v+' 작아짐</span><span>'+o.v+' 커짐 →</span></div><input type="range" min="'+o.min+'" max="'+o.max+'" step="'+o.step+'" value="'+o.start+'" aria-label="'+o.v+'"><button type="button">▶ 자동재생</button>';
+const q=e=>d.querySelector(e),st=q(".st"),sv=q("svg"),rg=q("input"),bt=q("button");
+function draw(){const r=o.draw(+rg.value);sv.innerHTML=r.svg;st.innerHTML=r.text}
+let t=null;
+const stop=()=>{clearTimeout(t);t=null;bt.textContent="▶ 자동재생"};
+function step(){if(!d.isConnected)return stop();rg.value=+rg.value+o.step;draw();const a=+rg.value;
+if(a>=o.max)return stop();t=setTimeout(step,o.stops.includes(a)?1600:260)}
+bt.onclick=()=>{if(t)return stop();if(+rg.value>=o.max||+rg.value==o.start)rg.value=o.min;draw();bt.textContent="⏸ 멈춤";t=setTimeout(step,700)};
+rg.oninput=()=>{stop();draw()};draw();
+const g=card.querySelector(".gw");g?g.after(d):card.append(d)}
+const RED=s=>'<b style="color:#d0342c">'+s+'</b>';
+function plane(x0,x1,y0,y1,H){const X=x=>10+(x-x0)/(x1-x0)*340,Y=y=>H-10-(y-y0)/(y1-y0)*(H-20);
+return{X,Y,axes:'<path d="M6 '+Y(0)+'H354M'+X(0)+' 8V'+(H-6)+'" stroke="var(--sub)" fill="none"/><path d="M359 '+Y(0)+'l-10 -4v8zM'+X(0)+' 2l-4 10h8z" fill="var(--sub)"/><text x="'+(X(0)-13)+'" y="'+(Y(0)+16)+'">O</text><text x="348" y="'+(Y(0)-8)+'">x</text><text x="'+(X(0)+8)+'" y="14">y</text>',
+path(f,a,b,st){const p=[];for(let i=0;i<=80;i++){const x=a+(b-a)*i/80;p.push(X(x)+" "+Y(f(x)))}return '<path d="M'+p.join("L")+'" fill="none" '+st+'/>'},
+dot(x,y,c){return '<circle cx="'+X(x)+'" cy="'+Y(y)+'" r="5" fill="'+c+'" stroke="#fff" stroke-width="1.5"/>'},
+tx(x,y,t,dx=0,dy=0){return '<text x="'+(X(x)+dx)+'" y="'+(Y(y)+dy)+'" text-anchor="middle">'+t+'</text>'}}}
+/* 412번: 구간 끝 a */
+const S412={v:"a",H:330,min:.5,max:8,step:.5,start:1.5,stops:[3,5],draw(a){const P=plane(-1.2,9,-16,13,330),f=x=>11-(x-5)**2,m=Math.min(a,5),M=f(m),ok=M==7;
+let s=P.axes+P.path(f,0,8.8,'stroke="var(--sub)" stroke-dasharray="3 4"')+P.path(f,0,a,'stroke="var(--main)" stroke-width="4"')
++'<path d="M'+P.X(0)+' '+P.Y(M)+'H'+P.X(m)+'" stroke="#d0342c" stroke-dasharray="4 3"/><path d="M'+P.X(a)+' '+P.Y(0)+'V'+P.Y(f(a))+'" stroke="var(--sub)" stroke-dasharray="4 3"/>'
++P.dot(m,M,"#d0342c")+P.dot(0,-14,"#2747c9")+P.tx(a,0,"a",0,f(a)<0?-7:16)+(Number.isInteger(M)?P.tx(0,M,M,-16,5):"")+P.tx(0,-14,"-14",-18,5);
+const t="0 ≤ x ≤ a &nbsp; a = "+frac(a)+"<br>"+(ok?RED("최댓값 7"):"<b>최댓값 "+frac(M)+"</b>")+" &nbsp; <b>최솟값 -14</b>";return{svg:s,text:t}}};
+/* 416번: 구간 [m, m+1] */
+const S416={v:"m",H:340,min:-1,max:4,step:.25,start:0,stops:[.5,.75,1.5,3],draw(m){const P=plane(-1.6,5.6,-6,6,340),f=x=>m+1.25-(x-1.5)**2,x=Math.min(Math.max(1.5,m),m+1),M=f(x),ok=Math.abs(M-2)<1e-9;
+let s='<rect x="'+P.X(m)+'" y="8" width="'+(P.X(m+1)-P.X(m))+'" height="324" fill="#e8a33d" opacity=".18"/>'+P.axes
++'<path d="M8 '+P.Y(2)+'H352" stroke="#d9772b" stroke-dasharray="6 4"/>'+P.tx(5.2,2,"y=2",0,-6)
++'<path d="M'+P.X(1.5)+' 8V332" stroke="var(--sub)" stroke-dasharray="2 4"/>'
++P.path(f,-1.4,4.4,'stroke="var(--sub)" stroke-dasharray="3 4"')+P.path(f,m,m+1,'stroke="var(--main)" stroke-width="4"')
++P.dot(x,M,"#d0342c")+P.tx(m,0,"m",0,30)+P.tx(m+1,0,"m+1",4,30);
+const w=m+1<1.5?"축이 구간의 오른쪽":m>1.5?"축이 구간의 왼쪽":"축이 구간 안";
+const t="m = "+frac(m)+" &nbsp; "+w+"<br>"+(ok?RED("최댓값 2"):"<b>최댓값 "+frac(M)+"</b>");return{svg:s,text:t}}};
+/* 391번: y=(x+2a)²+3 */
+const S391={v:"a",H:300,min:-2,max:2,step:.25,start:-1,stops:[-1,0,1],draw(a){const P=plane(-7,7,-1,12,300),f=x=>(x+2*a)**2+3,h=-2*a;
+const s=P.axes+'<path d="M8 '+P.Y(3)+'H352" stroke="#d9772b" stroke-width="3"/>'+P.tx(5.8,3,"y=3",0,18)
++P.path(f,h-2.9,h+2.9,'stroke="var(--main)" stroke-width="3"')+P.dot(h,3,"#d0342c")+P.tx(0,3,"3",-10,-6);
+return{svg:s,text:"a = "+frac(a)+" &nbsp; 꼭짓점 ( "+frac(h)+" , 3 )<br>"+RED("항상 y=3에 접해요")}}};
+function box(title,color,text,g,F){const d=document.createElement("div");d.className="s";d.style.setProperty("--k",color);
+let gi=0;d.innerHTML="<b>"+title+"</b><br>"+text.replace(/</g,"&lt;").split("$").map((t,i)=>i%2?t:t.replace(/\*\*(.+?)\*\*/g,'<span class="em">$1</span>').replace(/(?<![①②③④⑤ \t])[ \t]+(\(\d\))[ \t]+/g,"\n$1 ").replace(/[ \t]*→[ \t]*/g," →\u00a0")).join("$").split("@G").map(t=>t.trim().replace(/\n*(\$\$[^$]*\$\$)\n*/g,"$1").replace(/\n/g,"<br>")).join("@G").replace(/@G/g,()=>g?graph([].concat(g)[gi++]):"").replace("@F",F?fig(F):"");
+$("out").append(d);if(window.renderMathInElement)renderMathInElement(d,{delimiters:[{left:"$$",right:"$$",display:true},{left:"$",right:"$",display:false}],throwOnError:false});glue(d);fit(d);so(d);document.fonts&&document.fonts.ready.then(()=>{fit(d);so(d)})}
+// 영상 풀이: 번호:[시작초,끝초]
+const VID="",V={};
+function video(n,box,label){const v=V[n];if(!v)return;const id=v[2]||VID;const d=document.createElement("div");d.className="s vd";d.style.setProperty("--k","#d0342c");d.innerHTML="<b>🎬 "+(label||"영상 풀이")+"</b><button>▶ 영상 보기</button><a target='_blank' rel='noopener' href='https://youtu.be/"+id+"?t="+v[0]+"'>영상이 안 나오면 유튜브에서 보기</a>";const b=d.querySelector("button");b.onclick=()=>{log("영상_"+sec(),n);const f=document.createElement("iframe");f.src="https://www.youtube.com/embed/"+id+"?autoplay=1&playsinline=1&rel=0&start="+v[0]+(v[1]?"&end="+v[1]:"");f.allow="autoplay; encrypted-media; picture-in-picture; fullscreen";f.allowFullscreen=true;f.referrerPolicy="strict-origin-when-cross-origin";f.title=(label||n+"번 영상 풀이");b.replaceWith(f);const c=document.createElement("button");c.className="fold";c.textContent="접기 ▲";c.onclick=()=>{f.replaceWith(b);c.remove()};d.append(c)};(box||$("out")).append(d);return d}
+let cur=null;
+function place(n){const nav=$("nav"),out=$("out"),bs=[...nav.children].filter(x=>x!==out),cols=getComputedStyle(nav).gridTemplateColumns.split(" ").length,i=bs.findIndex(b=>b.textContent==n),e=Math.min(bs.length-1,Math.floor(i/cols)*cols+cols-1);bs[e].after(out);return bs[i]}
+function show(n){const q=Q[n];cur=n;$("out").classList.toggle("hw",true);for(const b of $("nav").children)b.setAttribute("aria-pressed",b.textContent==n);const pb=place(n);setTimeout(()=>{try{pb.scrollIntoView({block:"start",behavior:"smooth"})}catch(e){}},50);
+$("out").textContent="";T0=T1=Date.now();log("문제열기",n);
+let vd;const up=()=>{if(vd)while(vd.nextSibling)$("out").insertBefore(vd.nextSibling,vd)};
+const nx=(label,fn)=>{const b=document.createElement("button");b.id="full";b.textContent=label;b.onclick=()=>{b.remove();fn()};$("out").append(b)};
+nx("❓ 힌트 보기",()=>{log("힌트_"+sec(),n);box("❓ 힌트","#c99520",q.h);
+nx("👉 이렇게 풀자 보기",()=>{log("이렇게풀자_"+sec(),n);box("📖 문제 읽기","#6b7f99",q.p.split("$").map((t,i)=>i%2?t:t.replace(/,[ \t]*/g,"\n")).join("$"));box("👉 이렇게 풀자","#3b82c4",q.d.replace(/\s*(\(\d\))\s*(?=①)/g,"\n$1\n").replace(/\s*([①②③])/g,"\n$1").trim());
+nx("📖 전체 해설 보기",()=>{log("전체풀이_"+sec(),n);box("✏️ 이슬샘 풀이","#3f9a63",br(q.s),q.g,q.f);q.sl&&q.sl($("out").lastChild);q.c&&box("⚠️ 여기 조심!","#d9772b",br(q.c));box("💡 핵심 <span class=\"pt\">POINT</span>","#c99520",br(q.k));box("✅ 정답","#cc5a52",q.a);fb(n)});up()});up()});vd=video(n)}
+for(const n in Q){const b=document.createElement("button");b.textContent=n;if(V[n]){b.className="v";b.title="영상 풀이 있음"}if(Q[n].sl){b.classList.add("an");b.title=(b.title?b.title+", ":"")+"움직이는 그림 있음"}b.onclick=()=>{if(cur==n){cur=null;$("out").textContent="";b.setAttribute("aria-pressed",false)}else show(n)};$("nav").insertBefore(b,$("out"))}
+document.fonts.load("19px Nalgae","가").finally(()=>{try{me=JSON.parse(localStorage.getItem("iseul_code_a")||"null")}catch(e){me=null}const ok=()=>me&&me.n&&Object.values(CODES).includes(me.c);if(ok()&&me.c!="선생님")crypto.subtle.digest("SHA-256",new TextEncoder().encode(me.n)).then(b=>CODES[[...new Uint8Array(b)].map(x=>x.toString(16).padStart(2,"0")).join("")]?start():gate());else ok()?start():gate()});
+</script></body></html>
