@@ -2,6 +2,7 @@
 (function(){
 const UNITS=[
 ["hae-z3w8k","평면좌표<br>직선의 방정식"],
+["hae-z7m4q","원의 방정식"],
 ];
 const nav=document.getElementById("unit");if(!nav)return;
 const here=location.pathname.split("/")[1];
